@@ -11153,36 +11153,36 @@ PM4_10481	正文剧情(G2_op1)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	43	RO
 PM4_10482	正文剧情(G2_op1)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	47	ROOM.G2/0023a19e	カジノでのアルバイトが\n出来るようになりました。	可以\n在賭場兼職了。	可以\n在赌场兼职了。	
 PM4_10483	正文剧情(G2_op1)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	51	ROOM.G2/0023a296	メイド酒場でのアルバイトが\n出来るようになりました。	可以\n在女僕酒場兼職了。	可以\n在女仆酒馆兼职了。	
 PM4_10484	正文剧情(G2_op1)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	51	ROOM.G2/0023a392	怪しい酒場でのアルバイトが\n出来るようになりました。	可以\n在可疑酒場兼職了。	可以\n在可疑酒馆兼职了。	
-PM4_10485	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	6	PRIME4.G2/0000dd22	見出し	  標題		
-PM4_10486	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	8	PRIME4.G2/0000dd3d	コメント	    備註		
-PM4_10487	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	2	10	PRIME4.G2/0000dd5a	パトリシア	巾特莉西亞		
-PM4_10488	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	2	6	PRIME4.G2/0000dd79	ヘイス	海斯		
-PM4_10489	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	8	PRIME4.G2/0000de59	いきなり	    突然		
-PM4_10490	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	10	PRIME4.G2/0000de76	はじめから	  從頭開始		
-PM4_10491	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	12	PRIME4.G2/0000de95	開発テスト用	  開發測試用		
-PM4_10492	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	12	PRIME4.G2/0000deb6	演出テスト用	  演出測試用		
-PM4_10493	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	16	PRIME4.G2/0000ded7	コマンドデバック	        指令除錯		
-PM4_10494	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	14	PRIME4.G2/000106bf	システムロード	    系統讀資料		
-PM4_10495	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	14	PRIME4.G2/000106e2	システムセーブ	    系統存資料		
-PM4_10496	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	7	4	ROOM.G2/00018484	買う	  買		
-PM4_10497	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	7	8	ROOM.G2/0001849d	買わない	    不買		
-PM4_10498	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	7	4	ROOM.G2/000184ea	売る	  賣		
-PM4_10499	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	4	8	ROOM.G2/00018503	売らない	    不賣		
-PM4_10500	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	12	4	ROOM.G2/00018550	はい	  是		
-PM4_10501	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	12	6	ROOM.G2/00018569	いいえ	    否		
-PM4_10502	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	4	16	ROOM.G2/0001914e	%d年目%2d月%2d日	%d年%2d月%2d日		占位符:%d,%2d,%2d
-PM4_10503	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	1045	8	ROOM.G2/000219cd	キューブ	丘布		
-PM4_10504	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/0002443e	経過年月	經過年月		
-PM4_10505	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/0002445b	隠しパラ	隱藏參數		
-PM4_10506	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/00024478	スケ日数	日程天數		
-PM4_10507	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	10	ROOM.G2/00024495	スケランク	  日程等級		
-PM4_10508	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/000244b4	１カ月進む	推進１個月		
-PM4_10509	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/000244d3	１年進む	推進１年		
-PM4_10510	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/000244f0	年月指定	指定年月		
-PM4_10511	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/0002450d	パラ調整１	參數調整１		
-PM4_10512	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/0002452c	パラ調整２	參數調整２		
-PM4_10513	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/0002454b	ちょフラグ	    小旗標		
-PM4_10514	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	22	ROOM.G2/000245a5	経過年：%d、経過月：%d	經過年：%d、經過月：%d		占位符:%d,%d
+PM4_10485	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	6	PRIME4.G2/0000dd22	見出し	  標題	  标题	
+PM4_10486	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	8	PRIME4.G2/0000dd3d	コメント	    備註	    备注	
+PM4_10487	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	2	10	PRIME4.G2/0000dd5a	パトリシア	巾特莉西亞	帕特莉西亚	
+PM4_10488	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	2	6	PRIME4.G2/0000dd79	ヘイス	海斯	海斯	
+PM4_10489	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	8	PRIME4.G2/0000de59	いきなり	    突然	    突然	
+PM4_10490	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	10	PRIME4.G2/0000de76	はじめから	  從頭開始	  从头开始	
+PM4_10491	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	12	PRIME4.G2/0000de95	開発テスト用	  開發測試用	  开发测试用	
+PM4_10492	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	12	PRIME4.G2/0000deb6	演出テスト用	  演出測試用	  演出测试用	
+PM4_10493	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	16	PRIME4.G2/0000ded7	コマンドデバック	        指令除錯	        指令除错	
+PM4_10494	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	14	PRIME4.G2/000106bf	システムロード	    系統讀資料	    系统读资料	
+PM4_10495	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2	1	14	PRIME4.G2/000106e2	システムセーブ	    系統存資料	    系统存资料	
+PM4_10496	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	7	4	ROOM.G2/00018484	買う	  買	  买	
+PM4_10497	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	7	8	ROOM.G2/0001849d	買わない	    不買	    不买	
+PM4_10498	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	7	4	ROOM.G2/000184ea	売る	  賣	  卖	
+PM4_10499	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	4	8	ROOM.G2/00018503	売らない	    不賣	    不卖	
+PM4_10500	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	12	4	ROOM.G2/00018550	はい	  是	  是	
+PM4_10501	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	12	6	ROOM.G2/00018569	いいえ	    否	    否	
+PM4_10502	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	4	16	ROOM.G2/0001914e	%d年目%2d月%2d日	%d年%2d月%2d日	%d年%2d月%2d日	占位符:%d,%2d,%2d
+PM4_10503	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|PRIME4.G2|ROOM.G2|TEST.G2	1045	8	ROOM.G2/000219cd	キューブ	丘布	丘布	
+PM4_10504	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/0002443e	経過年月	經過年月	经过年月	
+PM4_10505	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/0002445b	隠しパラ	隱藏參數	隐藏参数	
+PM4_10506	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/00024478	スケ日数	日程天數	日程天数	
+PM4_10507	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	10	ROOM.G2/00024495	スケランク	  日程等級	  日程等级	
+PM4_10508	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/000244b4	１カ月進む	推進１個月	推进１个月	
+PM4_10509	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/000244d3	１年進む	推進１年	推进１年	
+PM4_10510	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/000244f0	年月指定	指定年月	指定年月	
+PM4_10511	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/0002450d	パラ調整１	參數調整１	参数调整１	
+PM4_10512	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/0002452c	パラ調整２	參數調整２	参数调整２	
+PM4_10513	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/0002454b	ちょフラグ	    小旗標	    小旗标	
+PM4_10514	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	22	ROOM.G2/000245a5	経過年：%d、経過月：%d	經過年：%d、經過月：%d	经过年：%d、经过月：%d	占位符:%d,%d
 PM4_10515	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	22	ROOM.G2/0002461a	ＢＭＩ：%d、魔族度：%d		ＢＭＩ：%d、魔族度：%d	占位符:%d,%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10516	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	4	ROOM.G2/00025338	１月		１月	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10517	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	4	ROOM.G2/00025351	２月		２月	原版为纯汉字/繁中沿用，转简中需核对简体化
@@ -11196,666 +11196,666 @@ PM4_10524	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	4	R
 PM4_10525	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	6	ROOM.G2/00025433	１０月		１０月	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10526	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	6	ROOM.G2/0002544e	１１月		１１月	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10527	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	6	ROOM.G2/00025469	１２月		１２月	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10528	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	4	ROOM.G2/00025524	体力	體力		
+PM4_10528	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	4	ROOM.G2/00025524	体力	體力	体力	
 PM4_10529	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	4	ROOM.G2/0002553d	知力		智力	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10530	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	4	ROOM.G2/00025556	魅力		魅力	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10531	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/0002556f	プライド	    自尊		
-PM4_10532	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/0002558c	モラル	  道德		
-PM4_10533	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	4	ROOM.G2/000255a7	気品	氣品		
+PM4_10531	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/0002556f	プライド	    自尊	    自尊	
+PM4_10532	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/0002558c	モラル	  道德	  道德	
+PM4_10533	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	4	ROOM.G2/000255a7	気品	氣品	气品	
 PM4_10534	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	6	ROOM.G2/000255c0	感受性		感受性	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10535	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/000255db	気立て	  情緒		
+PM4_10535	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/000255db	気立て	  情緒	  情绪	
 PM4_10536	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	6	ROOM.G2/000255f6	知名度		知名度	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10537	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	8	ROOM.G2/00025611	武術能力		武术能力	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10538	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	8	ROOM.G2/0002562e	魔術能力		魔术能力	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10539	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	8	ROOM.G2/0002569b	体力：%d	體力：%d		占位符:%d
+PM4_10539	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	8	ROOM.G2/0002569b	体力：%d	體力：%d	体力：%d	占位符:%d
 PM4_10540	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	8	ROOM.G2/00025774	知力：%d		智力：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10541	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	8	ROOM.G2/0002584d	魅力：%d		魅力：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10542	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	12	ROOM.G2/00025926	プライド：%d	自尊：%d		占位符:%d
-PM4_10543	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	10	ROOM.G2/00025a07	モラル：%d	道德：%d		占位符:%d
-PM4_10544	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	8	ROOM.G2/00025ae4	気品：%d	氣品：%d		占位符:%d
+PM4_10542	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	12	ROOM.G2/00025926	プライド：%d	自尊：%d	自尊：%d	占位符:%d
+PM4_10543	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	10	ROOM.G2/00025a07	モラル：%d	道德：%d	道德：%d	占位符:%d
+PM4_10544	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	8	ROOM.G2/00025ae4	気品：%d	氣品：%d	气品：%d	占位符:%d
 PM4_10545	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	10	ROOM.G2/00025bbd	感受性：%d		感受性：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10546	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	10	ROOM.G2/00025c9a	気立て：%d	情緒：%d		占位符:%d
+PM4_10546	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	10	ROOM.G2/00025c9a	気立て：%d	情緒：%d	情绪：%d	占位符:%d
 PM4_10547	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	10	ROOM.G2/00025d77	知名度：%d		知名度：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10548	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	12	ROOM.G2/00025e54	武術能力：%d		武术能力：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10549	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	12	ROOM.G2/00025f35	魔術能力：%d		魔术能力：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10550	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	4	ROOM.G2/00026040	因業		因业	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10551	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/00026059	疲労度	疲勞度		
+PM4_10551	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/00026059	疲労度	疲勞度	疲劳度	
 PM4_10552	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	4	4	ROOM.G2/00026074	魔族		魔族	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10553	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/000260ae	信頼シャルル	    信任夏爾		
-PM4_10554	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/000260cf	信頼ヴァロア	  信任瓦羅亞		
-PM4_10555	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/00026132	信頼クリスチ	  信任克莉絲		
-PM4_10556	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/00026195	信頼キューブ	    信任丘布		
+PM4_10553	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/000260ae	信頼シャルル	    信任夏爾	    信任夏尔	
+PM4_10554	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/000260cf	信頼ヴァロア	  信任瓦羅亞	  信任瓦罗亚	
+PM4_10555	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/00026132	信頼クリスチ	  信任克莉絲	  信任克莉丝	
+PM4_10556	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/00026195	信頼キューブ	    信任丘布	    信任丘布	
 PM4_10557	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	6	ROOM.G2/000261b6	所持金		所持金	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10558	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	8	ROOM.G2/00026221	因業：%d		因业：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10559	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	10	ROOM.G2/000262fa	疲労度：%d	疲勞度：%d		占位符:%d
+PM4_10559	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	10	ROOM.G2/000262fa	疲労度：%d	疲勞度：%d	疲劳度：%d	占位符:%d
 PM4_10560	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	8	ROOM.G2/000263d7	魔族：%d		魔族：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10561	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	12	ROOM.G2/000264b0	信頼度父：%d	父信任度：%d		占位符:%d
-PM4_10562	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	18	ROOM.G2/00026591	信頼度シャルル：%d	對夏爾信任度：%d		占位符:%d
-PM4_10563	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	18	ROOM.G2/0002667e	信頼度ヴァロア：%d	對瓦羅亞信任度：%d		占位符:%d
-PM4_10564	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	14	ROOM.G2/0002676b	信頼度リー：%d	對蕾信任度：%d		占位符:%d
-PM4_10565	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	16	ROOM.G2/00026850	信頼度リーゼ：%d	對莉潔信任度：%d		占位符:%d
-PM4_10566	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	22	ROOM.G2/00026939	信頼度クリスチーナ：%d	對克莉絲蒂娜信任度：%d		占位符:%d
-PM4_10567	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	16	ROOM.G2/00026a2e	信頼度マリー：%d	對瑪麗信任度：%d		占位符:%d
-PM4_10568	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	16	ROOM.G2/00026b17	信頼度カレン：%d	對凱倫信任度：%d		占位符:%d
-PM4_10569	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	18	ROOM.G2/00026c00	信頼度キューブ：%d	對丘布信任度：%d		占位符:%d
+PM4_10561	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	12	ROOM.G2/000264b0	信頼度父：%d	父信任度：%d	父信任度：%d	占位符:%d
+PM4_10562	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	18	ROOM.G2/00026591	信頼度シャルル：%d	對夏爾信任度：%d	对夏尔信任度：%d	占位符:%d
+PM4_10563	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	18	ROOM.G2/0002667e	信頼度ヴァロア：%d	對瓦羅亞信任度：%d	对瓦罗亚信任度：%d	占位符:%d
+PM4_10564	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	14	ROOM.G2/0002676b	信頼度リー：%d	對蕾信任度：%d	对蕾信任度：%d	占位符:%d
+PM4_10565	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	16	ROOM.G2/00026850	信頼度リーゼ：%d	對莉潔信任度：%d	对莉泽信任度：%d	占位符:%d
+PM4_10566	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	22	ROOM.G2/00026939	信頼度クリスチーナ：%d	對克莉絲蒂娜信任度：%d	对克莉丝蒂娜信任度：%d	占位符:%d
+PM4_10567	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	16	ROOM.G2/00026a2e	信頼度マリー：%d	對瑪麗信任度：%d	对玛莉信任度：%d	占位符:%d
+PM4_10568	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	16	ROOM.G2/00026b17	信頼度カレン：%d	對凱倫信任度：%d	对凯伦信任度：%d	占位符:%d
+PM4_10569	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	2	18	ROOM.G2/00026c00	信頼度キューブ：%d	對丘布信任度：%d	对丘布信任度：%d	占位符:%d
 PM4_10570	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	2	10	ROOM.G2/00026ced	所持金：%d		所持金：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10571	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/00026ddc	全スケＯＮ	全日程開開		
-PM4_10572	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/00026e1a	フラグいじり	    修改旗標		
-PM4_10573	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/00026e3b	よこせ	  橫向		
+PM4_10571	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/00026ddc	全スケＯＮ	全日程開開	全日程开启	
+PM4_10572	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/00026e1a	フラグいじり	    修改旗標	    修改旗标	
+PM4_10573	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/00026e3b	よこせ	  橫向	  横向	
 PM4_10574	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	10	ROOM.G2/0002710c	０（初級）		０（初级）	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10575	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	10	ROOM.G2/0002712b	１（中級）		１（中级）	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10576	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	10	ROOM.G2/0002714a	２（上級）		２（上级）	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10577	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	10	ROOM.G2/00027169	３（師範）		３（师范）	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10578	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/000272b3	シャルルＯＮ	    夏爾開開		
-PM4_10579	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/000272d4	ヴァロアＯＮ	  瓦羅亞開開		
-PM4_10580	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/000272f5	リーＯＮ	  蕾開開		
-PM4_10581	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/00027312	魔界ＧＯ	前往魔界		
-PM4_10582	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/0002732f	豚小屋ＯＮ	  豬舍開開		
-PM4_10583	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/0002734e	竜谷ＯＮ	龍谷開開		
+PM4_10578	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/000272b3	シャルルＯＮ	    夏爾開開	    夏尔开启	
+PM4_10579	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/000272d4	ヴァロアＯＮ	  瓦羅亞開開	  瓦罗亚开启	
+PM4_10580	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/000272f5	リーＯＮ	  蕾開開	  蕾开启	
+PM4_10581	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/00027312	魔界ＧＯ	前往魔界	前往魔界	
+PM4_10582	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/0002732f	豚小屋ＯＮ	  豬舍開開	  猪舍开启	
+PM4_10583	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/0002734e	竜谷ＯＮ	龍谷開開	龙谷开启	
 PM4_10584	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	10	ROOM.G2/000279bb	調整値：%d		调整值：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10585	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/000288e2	道具屋	道具店		
+PM4_10585	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	6	ROOM.G2/000288e2	道具屋	道具店	道具店	
 PM4_10586	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	6	ROOM.G2/000288fd	洋品店		洋品店	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10587	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/00028918	レストラン	      餐廳		
-PM4_10588	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	4	ROOM.G2/00028937	教会	教堂		
-PM4_10589	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	4	ROOM.G2/00028950	病院	醫院		
-PM4_10590	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/00028984	魔界の道具屋	  魔界道具店		
-PM4_10591	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2|ROOM.G2	2	6	ROOM.G2/00028dce	セーブ	存資料		
-PM4_10592	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2|ROOM.G2	2	6	ROOM.G2/00028de9	ロード	讀資料		
-PM4_10593	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/00028e04	オプション	      選項		
+PM4_10587	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/00028918	レストラン	      餐廳	      餐厅	
+PM4_10588	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	4	ROOM.G2/00028937	教会	教堂	教堂	
+PM4_10589	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	4	ROOM.G2/00028950	病院	醫院	医院	
+PM4_10590	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	12	ROOM.G2/00028984	魔界の道具屋	  魔界道具店	  魔界道具店	
+PM4_10591	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2|ROOM.G2	2	6	ROOM.G2/00028dce	セーブ	存資料	存资料	
+PM4_10592	选项人名UI(G2_op2)	已译(繁中)	PRIME4.G2|ROOM.G2	2	6	ROOM.G2/00028de9	ロード	讀資料	读资料	
+PM4_10593	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/00028e04	オプション	      選項	      选项	
 PM4_10594	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	ROOM.G2	1	8	ROOM.G2/00028e32	操作説明		操作说明	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10595	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/00028e54	タイトルへ	    回標題		
-PM4_10596	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/00028e82	ちょっと	    稍微		
-PM4_10597	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0002a143	挨拶	問好		
-PM4_10598	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0002a15c	やさしく話す	    温和地説		
-PM4_10599	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0002a17d	厳しく話す	  嚴厲地説		
-PM4_10600	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	18	ROOM.G2/0002a19c	おこづかいをあげる	          給零用錢		
-PM4_10601	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	14	ROOM.G2/0003a8a6	無理はさせない	    不勉強女兒		
-PM4_10602	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	12	ROOM.G2/0003a8d4	活発に育てる	  快樂地養育		
-PM4_10603	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	18	ROOM.G2/0003a8f5	おしとやかに育てる	        文雅地養育		
-PM4_10604	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	16	ROOM.G2/0003a91c	ダイエットさせる	      讓女兒減肥		
-PM4_10605	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b39a	妖精の蜜	妖精的蜜		
-PM4_10606	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b40c	知恵の実	智慧的果		
-PM4_10607	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003b47e	栄光の果実	榮光的果實		
-PM4_10608	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b4f2	秩序の種	秩序的種		
-PM4_10609	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003b564	高貴なる泉水	  高貴的泉水		
-PM4_10610	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0003b5da	やさしさの玉露	      温柔之露		
-PM4_10611	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003b652	芸術の水飴	  藝術的糖		
-PM4_10612	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003b6c6	魅惑の香水	魅惑的香水		
-PM4_10613	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003b73a	清らかな若葉	  清純的嫩葉		
-PM4_10614	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b7b0	武神の香	武神的香		
-PM4_10615	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b822	天帝の香	天帝的香		
-PM4_10616	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003b894	妖精のしずく	  妖精的露水		
+PM4_10595	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	10	ROOM.G2/00028e54	タイトルへ	    回標題	    回标题	
+PM4_10596	选项人名UI(G2_op2)	已译(繁中)	ROOM.G2	1	8	ROOM.G2/00028e82	ちょっと	    稍微	    稍微	
+PM4_10597	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0002a143	挨拶	問好	问好	
+PM4_10598	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0002a15c	やさしく話す	    温和地説	    温和地说	
+PM4_10599	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0002a17d	厳しく話す	  嚴厲地説	  严厉地说	
+PM4_10600	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	18	ROOM.G2/0002a19c	おこづかいをあげる	          給零用錢	          给零用钱	
+PM4_10601	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	14	ROOM.G2/0003a8a6	無理はさせない	    不勉強女兒	    不勉强女儿	
+PM4_10602	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	12	ROOM.G2/0003a8d4	活発に育てる	  快樂地養育	  快乐地养育	
+PM4_10603	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	18	ROOM.G2/0003a8f5	おしとやかに育てる	        文雅地養育	        文雅地养育	
+PM4_10604	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	16	ROOM.G2/0003a91c	ダイエットさせる	      讓女兒減肥	      让女儿减肥	
+PM4_10605	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b39a	妖精の蜜	妖精的蜜	妖精的蜜	
+PM4_10606	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b40c	知恵の実	智慧的果	智慧的果	
+PM4_10607	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003b47e	栄光の果実	榮光的果實	荣光的果实	
+PM4_10608	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b4f2	秩序の種	秩序的種	秩序的种	
+PM4_10609	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003b564	高貴なる泉水	  高貴的泉水	  高贵的泉水	
+PM4_10610	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0003b5da	やさしさの玉露	      温柔之露	      温柔之露	
+PM4_10611	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003b652	芸術の水飴	  藝術的糖	  艺术的糖	
+PM4_10612	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003b6c6	魅惑の香水	魅惑的香水	魅惑的香水	
+PM4_10613	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003b73a	清らかな若葉	  清純的嫩葉	  清纯的嫩叶	
+PM4_10614	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b7b0	武神の香	武神的香	武神的香	
+PM4_10615	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003b822	天帝の香	天帝的香	天帝的香	
+PM4_10616	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003b894	妖精のしずく	  妖精的露水	  妖精的露水	
 PM4_10617	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0003b90a	超神水		超神水	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10618	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003baae	魔界の清水	  魔界清水		
-PM4_10619	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003bb22	禁断の実	    禁果		
+PM4_10618	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003baae	魔界の清水	  魔界清水	  魔界清水	
+PM4_10619	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003bb22	禁断の実	    禁果	    禁果	
 PM4_10620	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0003bcc8	聖水		圣水	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10621	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	6	ROOM.G2/0003c2f7	普段着	  常服		
-PM4_10622	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	4	ROOM.G2/0003c32d	夏服	夏裝		
-PM4_10623	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	4	ROOM.G2/0003c361	冬服	冬裝		
-PM4_10624	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	6	ROOM.G2/0003c395	ドレス	  洋裝		
-PM4_10625	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0003c3e3	シルクのドレス	      絲綢洋裝		
-PM4_10626	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003c439	豪華なドレス	    華麗洋裝		
-PM4_10627	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	6	ROOM.G2/0003c4a5	武術着	武術服		
-PM4_10628	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003c50b	魔術師の正装	  魔術師正裝		
-PM4_10629	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003c577	レザースーツ	    皮裝西裝		
-PM4_10630	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	6	ROOM.G2/0003c5e3	修道服	修士服		
-PM4_10631	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/0003c631	ウェディングドレス	              婚紗		
-PM4_10632	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003c673	不良の服	  不良服		
-PM4_10633	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003c6ab	パジャマ	    睡衣		
-PM4_10634	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	12	ROOM.G2/0003c6e3	傾国のローブ	      傾國袍		
-PM4_10635	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	12	ROOM.G2/0003c737	魔姫のドレス	    魔姫洋裝		
-PM4_10636	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003c7bb	龍のドレス	  龍的洋裝		
-PM4_10637	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	165	6	ROOM.G2/0003e86b	ニエル	尼耶爾		
-PM4_10638	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	150	12	ROOM.G2/000407f2	ウォーボルフ	沃波魯夫		
-PM4_10639	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	895	6	ROOM.G2/000412dd	リーゼ	莉潔		
-PM4_10640	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	147	4	ROOM.G2/00043760	カイ	凱伊		
-PM4_10641	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	153	8	ROOM.G2/00046977	スナチネ	蘇娜奇涅		
-PM4_10642	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	174	6	ROOM.G2/00048e15	レロン	雷隆		
-PM4_10643	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	835	6	ROOM.G2/00049396	マリー	瑪麗		
-PM4_10644	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	195	12	ROOM.G2/0004bf0f	サーナティア	莎娜蒂亞		
-PM4_10645	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	877	12	ROOM.G2/0004c5d8	クリスチーナ	克莉絲蒂娜		
-PM4_10646	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	96	4	ROOM.G2/0004fba0	エマ	艾瑪		
-PM4_10647	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	117	6	ROOM.G2/00050daf	ハムル	哈姆爾		
-PM4_10648	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	123	6	ROOM.G2/00051fa1	エヴァ	艾娃		
-PM4_10649	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	183	6	ROOM.G2/00052e55	シラク	希拉庫		
-PM4_10650	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	45	6	ROOM.G2/000541be	ステラ	史黛拉		
-PM4_10651	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	60	8	ROOM.G2/0005572b	ウォルフ	沃爾夫		
-PM4_10652	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	129	12	ROOM.G2/00056995	ファットマン	法特曼		
-PM4_10653	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	150	8	ROOM.G2/00057aba	パンドン	班東		
-PM4_10654	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	144	6	ROOM.G2/00058c8d	レイブ	雷夫		
-PM4_10655	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	48	8	ROOM.G2/00059ef4	セリーナ	瑟琳娜		
-PM4_10656	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	120	4	ROOM.G2/0005b62d	レイ	雷夫		
-PM4_10657	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	159	10	ROOM.G2/0005ca8f	グレージュ	格蕾茱		
-PM4_10658	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	141	8	ROOM.G2/0005dfe5	トリタム	特利塔姆		
-PM4_10659	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0005ec3c	あげない	    不給		
-PM4_10660	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0005f399	入院させる	讓女兒住院		
-PM4_10661	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0005f3b8	自宅で療養する	      在家休養		
-PM4_10662	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0005f55a	自分で看病	  自己照顧		
-PM4_10663	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0005f579	キューブが看病	      丘布照顧		
-PM4_10664	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006090d	いっしょに遊ぶ	        一起玩		
-PM4_10665	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	10	ROOM.G2/00060930	手をにぎる	牽女兒的手		
-PM4_10666	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/0006094f	花を摘んであげる	      助女兒摘花		
-PM4_10667	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00060f2f	水にさわる	      湊水		
-PM4_10668	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00060f4e	いきなり水をかける	          突然淋水		
-PM4_10669	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00060f75	一緒に砂山を作る	        一起堆沙		
-PM4_10670	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006181a	投げ返す	  失回去		
-PM4_10671	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00061837	すばやく避ける	      迅速閃避		
-PM4_10672	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	4	ROOM.G2/0006185a	叱る	責罵		
-PM4_10673	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00061e1c	感想を聞く	    聽感想		
-PM4_10674	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00061e3b	雪球を投げる	      失雪球		
-PM4_10675	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00061e5c	抱きしめる	  緊緊抱住		
-PM4_10676	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/000625a8	獣を倒す	撃倒魔獸		
-PM4_10677	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	21	6	ROOM.G2/000625de	ほめる	  誇獎		
-PM4_10678	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00062ccb	手伝う	  助忙		
-PM4_10679	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00062ce6	娘に対抗する	    對抗女兒		
-PM4_10680	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00062d07	呼び戻す	  叫回來		
-PM4_10681	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00063439	果物をもらう	      要水果		
-PM4_10682	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/0006345a	新しい果物を教える	          教新水果		
-PM4_10683	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00063481	食べ過ぎに注意する	      注意別吃太多		
-PM4_10684	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00063d8b	洗ってあげる	    助女兒洗		
-PM4_10685	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00063dac	一緒に入る	  一起進去		
-PM4_10686	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00063dcb	じっと見つめる	      凝視不放		
-PM4_10687	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006460e	風流を教える	      教風流		
-PM4_10688	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006462f	団子をもらう	      要團子		
-PM4_10689	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00064650	くつろぐ	    放鬆		
-PM4_10690	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00064f3d	まだまだ	  還不足		
-PM4_10691	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00064f5a	大きな貝を見せる	      拿出大貝殼		
-PM4_10692	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006579a	エサを変える	      換餌料		
-PM4_10693	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000657bb	放っておく	  放置不管		
-PM4_10694	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/000657da	交代する	    輪班		
-PM4_10695	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006617e	一緒に眺める	    一起眺望		
-PM4_10696	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/000661be	コートをかけてやる	          披上外套		
-PM4_10697	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/000667e9	いっしょに寝る	        一起睡		
-PM4_10698	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006680c	顔を見つめる	看著女兒的臉		
-PM4_10699	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006682d	鼻をくすぐる	  摸女兒鼻頭		
-PM4_10700	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00066f11	水をかける	      灑水		
-PM4_10701	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00066f30	まじまじとながめる	          凝神注視		
-PM4_10702	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/000677c7	星に祈る	對星祈祈		
-PM4_10703	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/000677e4	星について語る	      談論星星		
-PM4_10704	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00067807	娘を呼ぶ	  叫女兒		
-PM4_10705	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00067fc5	無視する	    無視		
-PM4_10706	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00067fe2	いたずらする	        搗蛋		
-PM4_10707	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000687c1	お礼をいう	      道謝		
-PM4_10708	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000687fb	頭にのせる	  頂在頭上		
-PM4_10709	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00068e5e	自分もやる	  自己也做		
-PM4_10710	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00068e7d	油を塗ってやる	    助女兒塗油		
-PM4_10711	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00068ea0	海に入る	    下海		
-PM4_10712	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00069611	虫を捕まえる	      抓昆蟲		
-PM4_10713	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00069632	歩き出す	    走動		
-PM4_10714	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006964f	すすきで遊ぶ	      玩芒草		
-PM4_10715	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00069d26	いっしょに入る	      一起進去		
-PM4_10716	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00069d49	立ち去る	    離開		
-PM4_10717	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00069d66	見つめる	    注視		
-PM4_10718	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006a525	引き離す	    拉開		
-PM4_10719	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006a542	治療を試みる	    嘗試治療		
-PM4_10720	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006a563	自然に任せる	    任其自然		
-PM4_10721	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006ad7d	夕日の方を向く	      面向夕陽		
-PM4_10722	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006ada0	娘を見つめる	    看著女兒		
-PM4_10723	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/0006adc1	夕日が沈むのに見入る	        看著夕陽落下		
-PM4_10724	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006b560	一緒に本を読む	      一起看書		
-PM4_10725	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006b583	エサをやる	      給餌		
-PM4_10726	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0006b5a2	寝る	睡覺		
-PM4_10727	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006bd20	１人にしとく	  讓女兒獨處		
-PM4_10728	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006bd41	肩をよせる	  靠著肩膀		
-PM4_10729	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006bd60	呼び寄せる	    叫過來		
-PM4_10730	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006c760	動物を威嚇する	      威嚇動物		
-PM4_10731	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006c783	静かに見守る	    默默守望		
-PM4_10732	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/0006cfba	正しい潜水法を教える	      教正確的潛水法		
-PM4_10733	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006cfe3	魚をつつく	      戳魚		
-PM4_10734	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006d002	水面に上がる	    浮上水面		
-PM4_10735	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006d828	声をかける	  出聲呼喊		
-PM4_10736	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006d847	服をおさえる	    抓住衣服		
-PM4_10737	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006d868	櫛を渡す	  遞梳子		
-PM4_10738	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006dfa9	いっしょに滑る	        一起滑		
-PM4_10739	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006dfcc	絶賛する	    稱讚		
-PM4_10740	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006dfe9	静かにながめる	      默默注視		
-PM4_10741	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006e7ac	匂いをかぐ	    聞味道		
-PM4_10742	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006e7cb	散歩に誘う	  邀請散歩		
-PM4_10743	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006e7ea	寝転がる	滾來滾去		
-PM4_10744	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/0006ef24	無理もないと言う	      説並非如此		
-PM4_10745	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/0006ef49	血相を変えて捜す	      變臉色搜尋		
-PM4_10746	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/0006ef6e	泳がないのかと聞く	        問是否不游		
-PM4_10747	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/0006f76f	遠くからながめる	      從遠處注視		
-PM4_10748	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006f794	刀を構える	      拔刀		
-PM4_10749	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006f7b3	そっと近づく	    悄悄靠近		
-PM4_10750	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0006ffbd	謝る	道歉		
-PM4_10751	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0006ffd6	逃げる	  逃走		
-PM4_10752	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006fff1	目が離せない	    目不轉睛		
-PM4_10753	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	63	4	ROOM.G2/000758a8	クマ	熊		
+PM4_10621	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	6	ROOM.G2/0003c2f7	普段着	  常服	  常服	
+PM4_10622	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	4	ROOM.G2/0003c32d	夏服	夏裝	夏装	
+PM4_10623	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	4	ROOM.G2/0003c361	冬服	冬裝	冬装	
+PM4_10624	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	6	ROOM.G2/0003c395	ドレス	  洋裝	  洋装	
+PM4_10625	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0003c3e3	シルクのドレス	      絲綢洋裝	      丝绸洋装	
+PM4_10626	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003c439	豪華なドレス	    華麗洋裝	    华丽洋装	
+PM4_10627	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	6	ROOM.G2/0003c4a5	武術着	武術服	武术服	
+PM4_10628	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003c50b	魔術師の正装	  魔術師正裝	  魔术师正装	
+PM4_10629	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0003c577	レザースーツ	    皮裝西裝	    皮装西装	
+PM4_10630	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	6	ROOM.G2/0003c5e3	修道服	修士服	修士服	
+PM4_10631	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/0003c631	ウェディングドレス	              婚紗	              婚纱	
+PM4_10632	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003c673	不良の服	  不良服	  不良服	
+PM4_10633	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0003c6ab	パジャマ	    睡衣	    睡衣	
+PM4_10634	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	12	ROOM.G2/0003c6e3	傾国のローブ	      傾國袍	      倾国袍	
+PM4_10635	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	4	12	ROOM.G2/0003c737	魔姫のドレス	    魔姫洋裝	    魔姬洋装	
+PM4_10636	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0003c7bb	龍のドレス	  龍的洋裝	  龙的洋装	
+PM4_10637	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	165	6	ROOM.G2/0003e86b	ニエル	尼耶爾	尼耶尔	
+PM4_10638	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	150	12	ROOM.G2/000407f2	ウォーボルフ	沃波魯夫	沃波鲁夫	
+PM4_10639	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	895	6	ROOM.G2/000412dd	リーゼ	莉潔	莉泽	
+PM4_10640	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	147	4	ROOM.G2/00043760	カイ	凱伊	凯伊	
+PM4_10641	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	153	8	ROOM.G2/00046977	スナチネ	蘇娜奇涅	苏娜奇涅	
+PM4_10642	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	174	6	ROOM.G2/00048e15	レロン	雷隆	雷隆	
+PM4_10643	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	835	6	ROOM.G2/00049396	マリー	瑪麗	玛莉	
+PM4_10644	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	195	12	ROOM.G2/0004bf0f	サーナティア	莎娜蒂亞	莎娜蒂亚	
+PM4_10645	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	877	12	ROOM.G2/0004c5d8	クリスチーナ	克莉絲蒂娜	克莉丝蒂娜	
+PM4_10646	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	96	4	ROOM.G2/0004fba0	エマ	艾瑪	艾玛	
+PM4_10647	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	117	6	ROOM.G2/00050daf	ハムル	哈姆爾	哈姆尔	
+PM4_10648	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	123	6	ROOM.G2/00051fa1	エヴァ	艾娃	艾娃	
+PM4_10649	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	183	6	ROOM.G2/00052e55	シラク	希拉庫	西拉克	
+PM4_10650	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	45	6	ROOM.G2/000541be	ステラ	史黛拉	史黛拉	
+PM4_10651	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	60	8	ROOM.G2/0005572b	ウォルフ	沃爾夫	沃尔夫	
+PM4_10652	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	129	12	ROOM.G2/00056995	ファットマン	法特曼	法特曼	
+PM4_10653	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	150	8	ROOM.G2/00057aba	パンドン	班東	班东	
+PM4_10654	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	144	6	ROOM.G2/00058c8d	レイブ	雷夫	雷夫	
+PM4_10655	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	48	8	ROOM.G2/00059ef4	セリーナ	瑟琳娜	瑟琳娜	
+PM4_10656	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	120	4	ROOM.G2/0005b62d	レイ	雷夫	雷伊	
+PM4_10657	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	159	10	ROOM.G2/0005ca8f	グレージュ	格蕾茱	格蕾茱	
+PM4_10658	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	141	8	ROOM.G2/0005dfe5	トリタム	特利塔姆	特利塔姆	
+PM4_10659	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0005ec3c	あげない	    不給	    不给	
+PM4_10660	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0005f399	入院させる	讓女兒住院	让女儿住院	
+PM4_10661	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0005f3b8	自宅で療養する	      在家休養	      在家休养	
+PM4_10662	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0005f55a	自分で看病	  自己照顧	  自己照顾	
+PM4_10663	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0005f579	キューブが看病	      丘布照顧	      丘布照顾	
+PM4_10664	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006090d	いっしょに遊ぶ	        一起玩	        一起玩	
+PM4_10665	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	10	ROOM.G2/00060930	手をにぎる	牽女兒的手	牵女儿的手	
+PM4_10666	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/0006094f	花を摘んであげる	      助女兒摘花	      助女儿摘花	
+PM4_10667	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00060f2f	水にさわる	      湊水	      凑水	
+PM4_10668	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00060f4e	いきなり水をかける	          突然淋水	          突然淋水	
+PM4_10669	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00060f75	一緒に砂山を作る	        一起堆沙	        一起堆沙	
+PM4_10670	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006181a	投げ返す	  失回去	  扔回去	
+PM4_10671	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00061837	すばやく避ける	      迅速閃避	      迅速闪避	
+PM4_10672	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	4	ROOM.G2/0006185a	叱る	責罵	责骂	
+PM4_10673	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00061e1c	感想を聞く	    聽感想	    听感想	
+PM4_10674	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00061e3b	雪球を投げる	      失雪球	      扔雪球	
+PM4_10675	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00061e5c	抱きしめる	  緊緊抱住	  紧紧抱住	
+PM4_10676	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/000625a8	獣を倒す	撃倒魔獸	击倒魔兽	
+PM4_10677	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	21	6	ROOM.G2/000625de	ほめる	  誇獎	  夸奖	
+PM4_10678	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00062ccb	手伝う	  助忙	  帮忙	
+PM4_10679	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00062ce6	娘に対抗する	    對抗女兒	    对抗女儿	
+PM4_10680	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00062d07	呼び戻す	  叫回來	  叫回来	
+PM4_10681	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00063439	果物をもらう	      要水果	      要水果	
+PM4_10682	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/0006345a	新しい果物を教える	          教新水果	          教新水果	
+PM4_10683	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00063481	食べ過ぎに注意する	      注意別吃太多	      注意别吃太多	
+PM4_10684	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00063d8b	洗ってあげる	    助女兒洗	    助女儿洗	
+PM4_10685	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00063dac	一緒に入る	  一起進去	  一起进去	
+PM4_10686	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00063dcb	じっと見つめる	      凝視不放	      凝视不放	
+PM4_10687	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006460e	風流を教える	      教風流	      教风流	
+PM4_10688	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006462f	団子をもらう	      要團子	      要团子	
+PM4_10689	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00064650	くつろぐ	    放鬆	    放松	
+PM4_10690	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00064f3d	まだまだ	  還不足	  还不足	
+PM4_10691	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00064f5a	大きな貝を見せる	      拿出大貝殼	      拿出大贝壳	
+PM4_10692	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006579a	エサを変える	      換餌料	      换饵料	
+PM4_10693	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000657bb	放っておく	  放置不管	  放置不管	
+PM4_10694	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/000657da	交代する	    輪班	    轮班	
+PM4_10695	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006617e	一緒に眺める	    一起眺望	    一起眺望	
+PM4_10696	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/000661be	コートをかけてやる	          披上外套	          披上外套	
+PM4_10697	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/000667e9	いっしょに寝る	        一起睡	        一起睡	
+PM4_10698	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006680c	顔を見つめる	看著女兒的臉	看着女儿的脸	
+PM4_10699	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006682d	鼻をくすぐる	  摸女兒鼻頭	  摸女儿鼻头	
+PM4_10700	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00066f11	水をかける	      灑水	      洒水	
+PM4_10701	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00066f30	まじまじとながめる	          凝神注視	          凝神注视	
+PM4_10702	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/000677c7	星に祈る	對星祈祈	对星祈祷	
+PM4_10703	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/000677e4	星について語る	      談論星星	      谈论星星	
+PM4_10704	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00067807	娘を呼ぶ	  叫女兒	  叫女儿	
+PM4_10705	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00067fc5	無視する	    無視	    无视	
+PM4_10706	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00067fe2	いたずらする	        搗蛋	        捣蛋	
+PM4_10707	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000687c1	お礼をいう	      道謝	      道谢	
+PM4_10708	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000687fb	頭にのせる	  頂在頭上	  顶在头上	
+PM4_10709	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00068e5e	自分もやる	  自己也做	  自己也做	
+PM4_10710	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00068e7d	油を塗ってやる	    助女兒塗油	    助女儿涂油	
+PM4_10711	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00068ea0	海に入る	    下海	    下海	
+PM4_10712	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00069611	虫を捕まえる	      抓昆蟲	      抓昆虫	
+PM4_10713	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00069632	歩き出す	    走動	    走动	
+PM4_10714	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006964f	すすきで遊ぶ	      玩芒草	      玩芒草	
+PM4_10715	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00069d26	いっしょに入る	      一起進去	      一起进去	
+PM4_10716	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00069d49	立ち去る	    離開	    离开	
+PM4_10717	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00069d66	見つめる	    注視	    注视	
+PM4_10718	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006a525	引き離す	    拉開	    拉开	
+PM4_10719	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006a542	治療を試みる	    嘗試治療	    尝试治疗	
+PM4_10720	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006a563	自然に任せる	    任其自然	    任其自然	
+PM4_10721	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006ad7d	夕日の方を向く	      面向夕陽	      面向夕阳	
+PM4_10722	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006ada0	娘を見つめる	    看著女兒	    看着女儿	
+PM4_10723	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/0006adc1	夕日が沈むのに見入る	        看著夕陽落下	        看着夕阳落下	
+PM4_10724	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006b560	一緒に本を読む	      一起看書	      一起看书	
+PM4_10725	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006b583	エサをやる	      給餌	      给饵	
+PM4_10726	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0006b5a2	寝る	睡覺	睡觉	
+PM4_10727	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006bd20	１人にしとく	  讓女兒獨處	  让女儿独处	
+PM4_10728	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006bd41	肩をよせる	  靠著肩膀	  靠着肩膀	
+PM4_10729	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006bd60	呼び寄せる	    叫過來	    叫过来	
+PM4_10730	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006c760	動物を威嚇する	      威嚇動物	      威吓动物	
+PM4_10731	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006c783	静かに見守る	    默默守望	    默默守望	
+PM4_10732	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/0006cfba	正しい潜水法を教える	      教正確的潛水法	      教正确的潜水法	
+PM4_10733	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006cfe3	魚をつつく	      戳魚	      戳鱼	
+PM4_10734	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006d002	水面に上がる	    浮上水面	    浮上水面	
+PM4_10735	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006d828	声をかける	  出聲呼喊	  出声呼喊	
+PM4_10736	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006d847	服をおさえる	    抓住衣服	    抓住衣服	
+PM4_10737	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006d868	櫛を渡す	  遞梳子	  递梳子	
+PM4_10738	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006dfa9	いっしょに滑る	        一起滑	        一起滑	
+PM4_10739	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006dfcc	絶賛する	    稱讚	    称赞	
+PM4_10740	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0006dfe9	静かにながめる	      默默注視	      默默注视	
+PM4_10741	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006e7ac	匂いをかぐ	    聞味道	    闻味道	
+PM4_10742	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006e7cb	散歩に誘う	  邀請散歩	  邀请散步	
+PM4_10743	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0006e7ea	寝転がる	滾來滾去	滚来滚去	
+PM4_10744	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/0006ef24	無理もないと言う	      説並非如此	      说情有可原	
+PM4_10745	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/0006ef49	血相を変えて捜す	      變臉色搜尋	      变脸色搜寻	
+PM4_10746	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/0006ef6e	泳がないのかと聞く	        問是否不游	        问是否不游	
+PM4_10747	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/0006f76f	遠くからながめる	      從遠處注視	      从远处注视	
+PM4_10748	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0006f794	刀を構える	      拔刀	      拔刀	
+PM4_10749	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006f7b3	そっと近づく	    悄悄靠近	    悄悄靠近	
+PM4_10750	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0006ffbd	謝る	道歉	道歉	
+PM4_10751	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0006ffd6	逃げる	  逃走	  逃走	
+PM4_10752	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0006fff1	目が離せない	    目不轉睛	    目不转睛	
+PM4_10753	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	63	4	ROOM.G2/000758a8	クマ	熊	熊	
 PM4_10754	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	160	4	ROOM.G2/0007729d	大臣		大臣	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10755	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	24	4	ROOM.G2/0007ddea	行く	  去		
-PM4_10756	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	24	8	ROOM.G2/0007de03	行かない	    不去		
-PM4_10757	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	117	6	ROOM.G2/0007f728	パメラ	巾梅拉		
-PM4_10758	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00084eec	買いたい	    想買		
-PM4_10759	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00084f67	売りたい	    想賣		
-PM4_10760	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00084f84	店を出る	離開店鋪		
-PM4_10761	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	276	6	ROOM.G2/000850ac	アール	阿爾		
-PM4_10762	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00087324	やめる	  不要		
-PM4_10763	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000879a6	買っていく	    買回去		
-PM4_10764	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000879c5	やめておく	    先不要		
-PM4_10765	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	234	6	ROOM.G2/0008a02d	テレサ	泰瑞莎		
-PM4_10766	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	132	8	ROOM.G2/0008c72a	ナルサス	納爾薩斯		
-PM4_10767	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/0008ca6d	ふむ、治療費は%dＧだ。	唔，治療費要%dＧ。		占位符:%d
-PM4_10768	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	231	10	ROOM.G2/0008e189	ケットシー	凱特西		
-PM4_10769	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0008f188	商品を見る	    看商品		
-PM4_10770	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0008f1a7	商品を見ない	    不看商品		
-PM4_10771	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0008face	オーク	奧克		
-PM4_10772	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	126	8	ROOM.G2/0008fc1d	ダラタン	達拉坦		
-PM4_10773	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00092520	行ってみる	    去走走		
-PM4_10774	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	6	ROOM.G2/0009e7bf	町の人	鎮民		
-PM4_10775	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	234	8	ROOM.G2/000a5876	クライス	克蕾絲		
-PM4_10776	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	129	12	ROOM.G2/000adfac	オールドマン	奧爾德曼		
-PM4_10777	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	123	4	ROOM.G2/000ae1e4	テツ	鐵		
-PM4_10778	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000cd0eb	魔界に行く	    去魔界		
-PM4_10779	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/000cd10a	ダークタウンをぶらつく	          在暗黑街漫歩		
-PM4_10780	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	51	6	ROOM.G2/000cd298	ヨーダ	尤達		
-PM4_10781	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/000d5650	将来を占う（３０Ｇ）	占卜未來（３０Ｇ）		
-PM4_10782	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/000d5679	占い師と話す	和占卜師説話		
-PM4_10783	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	85	6	ROOM.G2/000d5db0	占い師	占卜師		
-PM4_10784	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	78	4	ROOM.G2/000d7e3b	門番	門衛		
+PM4_10755	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	24	4	ROOM.G2/0007ddea	行く	  去	  去	
+PM4_10756	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	24	8	ROOM.G2/0007de03	行かない	    不去	    不去	
+PM4_10757	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	117	6	ROOM.G2/0007f728	パメラ	巾梅拉	帕梅拉	
+PM4_10758	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00084eec	買いたい	    想買	    想买	
+PM4_10759	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00084f67	売りたい	    想賣	    想卖	
+PM4_10760	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00084f84	店を出る	離開店鋪	离开店铺	
+PM4_10761	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	276	6	ROOM.G2/000850ac	アール	阿爾	阿尔	
+PM4_10762	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00087324	やめる	  不要	  不要	
+PM4_10763	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000879a6	買っていく	    買回去	    买回去	
+PM4_10764	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000879c5	やめておく	    先不要	    先不要	
+PM4_10765	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	234	6	ROOM.G2/0008a02d	テレサ	泰瑞莎	特蕾莎	
+PM4_10766	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	132	8	ROOM.G2/0008c72a	ナルサス	納爾薩斯	纳尔萨斯	
+PM4_10767	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/0008ca6d	ふむ、治療費は%dＧだ。	唔，治療費要%dＧ。	唔，治疗费要%dＧ。	占位符:%d
+PM4_10768	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	231	10	ROOM.G2/0008e189	ケットシー	凱特西	凯特西	
+PM4_10769	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0008f188	商品を見る	    看商品	    看商品	
+PM4_10770	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/0008f1a7	商品を見ない	    不看商品	    不看商品	
+PM4_10771	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0008face	オーク	奧克	奥克	
+PM4_10772	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	126	8	ROOM.G2/0008fc1d	ダラタン	達拉坦	达拉坦	
+PM4_10773	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00092520	行ってみる	    去走走	    去走走	
+PM4_10774	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	6	ROOM.G2/0009e7bf	町の人	鎮民	镇民	
+PM4_10775	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	234	8	ROOM.G2/000a5876	クライス	克蕾絲	克蕾斯	
+PM4_10776	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	129	12	ROOM.G2/000adfac	オールドマン	奧爾德曼	奥尔德曼	
+PM4_10777	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	123	4	ROOM.G2/000ae1e4	テツ	鐵	铁	
+PM4_10778	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/000cd0eb	魔界に行く	    去魔界	    去魔界	
+PM4_10779	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/000cd10a	ダークタウンをぶらつく	          在暗黑街漫歩	          在暗黑街漫步	
+PM4_10780	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	51	6	ROOM.G2/000cd298	ヨーダ	尤達	尤达	
+PM4_10781	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/000d5650	将来を占う（３０Ｇ）	占卜未來（３０Ｇ）	占卜未来（３０Ｇ）	
+PM4_10782	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/000d5679	占い師と話す	和占卜師説話	和占卜师说话	
+PM4_10783	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	85	6	ROOM.G2/000d5db0	占い師	占卜師	占卜师	
+PM4_10784	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	78	4	ROOM.G2/000d7e3b	門番	門衛	门卫	
 PM4_10785	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	111	6	ROOM.G2/000d7e9d	執政官		执政官	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10786	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	87	4	ROOM.G2/000d7eb8	伯爵		伯爵	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10787	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	118	4	ROOM.G2/000d7ed1	司教	主教		
+PM4_10787	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	118	4	ROOM.G2/000d7ed1	司教	主教	主教	
 PM4_10788	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	114	4	ROOM.G2/000d7f03	王妃		王妃	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10789	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	264	4	ROOM.G2/000d7f1c	国王	國王		
-PM4_10790	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	75	8	ROOM.G2/000eb06e	ギリアム	吉利亞姆		
-PM4_10791	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	72	10	ROOM.G2/000ebb06	グロンソン	格隆森		
-PM4_10792	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	63	10	ROOM.G2/000ebe78	ヴァーチュ	瓦丘		
-PM4_10793	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	168	12	ROOM.G2/000f0396	バエナバコタ	巴埃納巴科塔		
-PM4_10794	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	147	10	ROOM.G2/000f66e2	ドリアドル	多利亞德爾		
-PM4_10795	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	147	8	ROOM.G2/000f6701	ヴィーナ	維娜		
-PM4_10796	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	150	10	ROOM.G2/000f671e	ガーランド	加蘭德		
-PM4_10797	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	87	10	ROOM.G2/000f673d	グレイトン	格雷頓		
+PM4_10789	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	264	4	ROOM.G2/000d7f1c	国王	國王	国王	
+PM4_10790	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	75	8	ROOM.G2/000eb06e	ギリアム	吉利亞姆	吉利亚姆	
+PM4_10791	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	72	10	ROOM.G2/000ebb06	グロンソン	格隆森	格隆森	
+PM4_10792	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	63	10	ROOM.G2/000ebe78	ヴァーチュ	瓦丘	瓦丘	
+PM4_10793	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	168	12	ROOM.G2/000f0396	バエナバコタ	巴埃納巴科塔	巴埃纳巴科塔	
+PM4_10794	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	147	10	ROOM.G2/000f66e2	ドリアドル	多利亞德爾	多利亚德尔	
+PM4_10795	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	147	8	ROOM.G2/000f6701	ヴィーナ	維娜	维娜	
+PM4_10796	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	150	10	ROOM.G2/000f671e	ガーランド	加蘭德	加兰德	
+PM4_10797	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	87	10	ROOM.G2/000f673d	グレイトン	格雷頓	格雷顿	
 PM4_10798	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	124	4	ROOM.G2/000f69f6	魔王		魔王	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10799	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/000fc3b6	姫様	公主		
-PM4_10800	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/000fc3ee	ちゃん	小寶貝		
-PM4_10801	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	10	ROOM.G2/0010dd88	屋台の親父	攤主		
-PM4_10802	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	8	ROOM.G2/0010e418	武闘大会	武鬥大會		
-PM4_10803	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	16	ROOM.G2/0010e435	ダンスコンテスト	        舞蹈比賽		
-PM4_10804	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	6	ROOM.G2/0010e45a	芸術祭	藝術祭		
-PM4_10805	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0010fe64	なれる	  當上		
-PM4_10806	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/0010fe7f	女の子らしいほうがいい	          該像個女孩子		
-PM4_10807	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0010feaa	答えない	  不回答		
-PM4_10808	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00110d4b	馬子にも衣装だと言う	      説馬子也要衣裝		
-PM4_10809	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00110d74	何も言わない	  什麼都不説		
-PM4_10810	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	33	8	ROOM.G2/001116ac	男の子Ａ	  男孩Ａ		
-PM4_10811	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	27	8	ROOM.G2/00111714	男の子Ｂ	  男孩Ｂ		
-PM4_10812	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	8	ROOM.G2/00111973	女の子Ａ	  女孩Ａ		
-PM4_10813	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00111e0b	助ける	  助忙		
-PM4_10814	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00111e26	見守る	  守望		
-PM4_10815	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00112e2d	気に入った	    中意了		
-PM4_10816	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00112e4c	気に入らなかった	          不中意		
-PM4_10817	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00112e71	高価な物買っちゃダメ	    不可以買貴重物品		
-PM4_10818	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0011345f	気にしない	    不在意		
-PM4_10819	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0011347e	残念だ	真可惜		
-PM4_10820	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00113499	気持ちだけでうれしい	      只是心意就開心		
-PM4_10821	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00113d08	昔の知り合い	  以前的熟人		
-PM4_10822	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00113d29	キューブが知っている	            丘布認識		
-PM4_10823	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00113d52	黙っている	      沈默		
-PM4_10824	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	6	ROOM.G2/00115c24	男の客	  男客		
-PM4_10825	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/00116ec0	聞く	  聽		
-PM4_10826	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00116ed9	聞かない	    不聽		
-PM4_10827	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	10	ROOM.G2/00117ece	男の子たち	    男孩們		
-PM4_10828	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00118f29	そんな奴は許せん	  絶不原諒那家廝		
-PM4_10829	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00118f4e	やっつけてしまえ	        給他好看		
-PM4_10830	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00118f73	許してあげなさい	        請饒了他		
+PM4_10799	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/000fc3b6	姫様	公主	公主	
+PM4_10800	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/000fc3ee	ちゃん	小寶貝	小宝贝	
+PM4_10801	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	10	ROOM.G2/0010dd88	屋台の親父	攤主	摊主	
+PM4_10802	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	8	ROOM.G2/0010e418	武闘大会	武鬥大會	武斗大会	
+PM4_10803	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	16	ROOM.G2/0010e435	ダンスコンテスト	        舞蹈比賽	        舞蹈比赛	
+PM4_10804	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	6	ROOM.G2/0010e45a	芸術祭	藝術祭	艺术祭	
+PM4_10805	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0010fe64	なれる	  當上	  当上	
+PM4_10806	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/0010fe7f	女の子らしいほうがいい	          該像個女孩子	          该像个女孩子	
+PM4_10807	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0010feaa	答えない	  不回答	  不回答	
+PM4_10808	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00110d4b	馬子にも衣装だと言う	      説馬子也要衣裝	      说人靠衣装	
+PM4_10809	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00110d74	何も言わない	  什麼都不説	  什么都不说	
+PM4_10810	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	33	8	ROOM.G2/001116ac	男の子Ａ	  男孩Ａ	  男孩Ａ	
+PM4_10811	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	27	8	ROOM.G2/00111714	男の子Ｂ	  男孩Ｂ	  男孩Ｂ	
+PM4_10812	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	8	ROOM.G2/00111973	女の子Ａ	  女孩Ａ	  女孩Ａ	
+PM4_10813	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00111e0b	助ける	  助忙	  帮忙	
+PM4_10814	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00111e26	見守る	  守望	  守望	
+PM4_10815	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00112e2d	気に入った	    中意了	    中意了	
+PM4_10816	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00112e4c	気に入らなかった	          不中意	          不中意	
+PM4_10817	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00112e71	高価な物買っちゃダメ	    不可以買貴重物品	    不可以买贵重物品	
+PM4_10818	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0011345f	気にしない	    不在意	    不在意	
+PM4_10819	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0011347e	残念だ	真可惜	真可惜	
+PM4_10820	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00113499	気持ちだけでうれしい	      只是心意就開心	      只是心意就开心	
+PM4_10821	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00113d08	昔の知り合い	  以前的熟人	  以前的熟人	
+PM4_10822	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00113d29	キューブが知っている	            丘布認識	            丘布认识	
+PM4_10823	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00113d52	黙っている	      沈默	      沉默	
+PM4_10824	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	6	ROOM.G2/00115c24	男の客	  男客	  男客	
+PM4_10825	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/00116ec0	聞く	  聽	  听	
+PM4_10826	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00116ed9	聞かない	    不聽	    不听	
+PM4_10827	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	10	ROOM.G2/00117ece	男の子たち	    男孩們	    男孩们	
+PM4_10828	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00118f29	そんな奴は許せん	  絶不原諒那家廝	  绝不原谅那家伙	
+PM4_10829	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00118f4e	やっつけてしまえ	        給他好看	        给他好看	
+PM4_10830	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00118f73	許してあげなさい	        請饒了他	        请饶了他	
 PM4_10831	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0011a861	民衆		民众	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10832	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	10	ROOM.G2/0011e46c	釣りに行く	    去釣魚		
-PM4_10833	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	12	ROOM.G2/0011e48b	お茶会に行く	  去參加茶會		
-PM4_10834	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/0011e4ac	３人で他のことをする	    三個人去做別的事		
-PM4_10835	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0011f347	チンピラ	  小混混		
-PM4_10836	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0011f59f	怪しい人	可疑人物		
-PM4_10837	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	18	8	ROOM.G2/0011f720	ナンパ男	花花公子		
-PM4_10838	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0011f9c5	ついていく	    跟上去		
-PM4_10839	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0011f9e4	ついていかない	        不跟去		
-PM4_10840	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00120f45	みんな	  大家		
-PM4_10841	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	30	10	ROOM.G2/00121283	白馬の青年	  白馬青年		
-PM4_10842	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0012258d	ＯＫする	    答應		
-PM4_10843	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/001225aa	やめとく	  先不要		
-PM4_10844	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/001225c7	また今度と言う	      改天再説		
-PM4_10845	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	18	14	ROOM.G2/00124745	なれなれしい男	死皮賴臉的男人		
-PM4_10846	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00124813	冷たく断る	  冷冷拒絶		
-PM4_10847	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00125985	ぜひお願いしたい	      希望能助忙		
-PM4_10848	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/001259aa	そのつもりはない	  我沒有那個打算		
-PM4_10849	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/001259cf	娘の希望を叶えたい	  想實現女兒的期望		
-PM4_10850	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001272b2	リーゼの母	莉潔的母親		
+PM4_10832	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	10	ROOM.G2/0011e46c	釣りに行く	    去釣魚	    去钓鱼	
+PM4_10833	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	12	ROOM.G2/0011e48b	お茶会に行く	  去參加茶會	  去参加茶会	
+PM4_10834	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/0011e4ac	３人で他のことをする	    三個人去做別的事	    三个人去做别的事	
+PM4_10835	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0011f347	チンピラ	  小混混	  小混混	
+PM4_10836	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0011f59f	怪しい人	可疑人物	可疑人物	
+PM4_10837	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	18	8	ROOM.G2/0011f720	ナンパ男	花花公子	花花公子	
+PM4_10838	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0011f9c5	ついていく	    跟上去	    跟上去	
+PM4_10839	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0011f9e4	ついていかない	        不跟去	        不跟去	
+PM4_10840	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00120f45	みんな	  大家	  大家	
+PM4_10841	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	30	10	ROOM.G2/00121283	白馬の青年	  白馬青年	  白马青年	
+PM4_10842	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0012258d	ＯＫする	    答應	    答应	
+PM4_10843	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/001225aa	やめとく	  先不要	  先不要	
+PM4_10844	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/001225c7	また今度と言う	      改天再説	      改天再说	
+PM4_10845	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	18	14	ROOM.G2/00124745	なれなれしい男	死皮賴臉的男人	死皮赖脸的男人	
+PM4_10846	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00124813	冷たく断る	  冷冷拒絶	  冷冷拒绝	
+PM4_10847	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/00125985	ぜひお願いしたい	      希望能助忙	      希望能帮忙	
+PM4_10848	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/001259aa	そのつもりはない	  我沒有那個打算	  我没有那个打算	
+PM4_10849	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/001259cf	娘の希望を叶えたい	  想實現女兒的期望	  想实现女儿的期望	
+PM4_10850	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001272b2	リーゼの母	莉潔的母親	莉泽的母亲	
 PM4_10851	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/00127a6f	青年		青年	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10852	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	441	8	ROOM.G2/00128099	シャルル	夏爾		
-PM4_10853	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	12	ROOM.G2/00129743	無愛想な青年	冷漠的青年		
-PM4_10854	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	549	8	ROOM.G2/0012a740	ヴァロア	瓦羅亞		
-PM4_10855	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	558	4	ROOM.G2/0012aedc	リー	蕾		
-PM4_10856	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0012bbd0	大臣の部下	大臣的部下		
-PM4_10857	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	24	8	ROOM.G2/0012f4bd	ドラゴン	龍		
-PM4_10858	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00131714	肯定する	    肯定		
-PM4_10859	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	8	ROOM.G2/00131731	否定する	    否定		
-PM4_10860	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	18	ROOM.G2/0013174e	商人は嫌いだと言う	      説不喜歡商人		
-PM4_10861	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001321f2	デートする	      約會		
-PM4_10862	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	4	ROOM.G2/00132211	ダメ	不行		
-PM4_10863	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	10	ROOM.G2/001338ee	リーを優先	    優先蕾		
-PM4_10864	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	14	ROOM.G2/0013390d	ヴァロアを優先	    優先瓦羅亞		
-PM4_10865	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00133930	２人一緒に……	兩人一起……		
-PM4_10866	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	24	10	ROOM.G2/00135999	チンピラＡ	小混混Ａ		
-PM4_10867	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	10	ROOM.G2/00135a0a	チンピラＢ	小混混Ｂ		
-PM4_10868	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	33	6	ROOM.G2/001377cf	司会者	主持人		
-PM4_10869	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/001379bc	観客１	觀衆１		
-PM4_10870	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00137a4a	観客２	觀衆２		
-PM4_10871	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00137ae2	観客３	觀衆３		
-PM4_10872	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00137e4c	うれしい	  真開心		
-PM4_10873	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/00137e69	全然	完全		
-PM4_10874	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00137e82	イザベルに見せたい	    想讓伊莎貝爾看		
-PM4_10875	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	8	ROOM.G2/00138a1d	観客たち	  觀衆們		
+PM4_10852	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	441	8	ROOM.G2/00128099	シャルル	夏爾	夏尔	
+PM4_10853	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	12	ROOM.G2/00129743	無愛想な青年	冷漠的青年	冷漠的青年	
+PM4_10854	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	549	8	ROOM.G2/0012a740	ヴァロア	瓦羅亞	瓦罗亚	
+PM4_10855	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	558	4	ROOM.G2/0012aedc	リー	蕾	蕾	
+PM4_10856	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0012bbd0	大臣の部下	大臣的部下	大臣的部下	
+PM4_10857	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	24	8	ROOM.G2/0012f4bd	ドラゴン	龍	龙	
+PM4_10858	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00131714	肯定する	    肯定	    肯定	
+PM4_10859	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	8	ROOM.G2/00131731	否定する	    否定	    否定	
+PM4_10860	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	18	ROOM.G2/0013174e	商人は嫌いだと言う	      説不喜歡商人	      说不喜欢商人	
+PM4_10861	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001321f2	デートする	      約會	      约会	
+PM4_10862	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	4	ROOM.G2/00132211	ダメ	不行	不行	
+PM4_10863	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	10	ROOM.G2/001338ee	リーを優先	    優先蕾	    优先蕾	
+PM4_10864	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	14	ROOM.G2/0013390d	ヴァロアを優先	    優先瓦羅亞	    优先瓦罗亚	
+PM4_10865	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/00133930	２人一緒に……	兩人一起……	两人一起……	
+PM4_10866	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	24	10	ROOM.G2/00135999	チンピラＡ	小混混Ａ	小混混Ａ	
+PM4_10867	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	10	ROOM.G2/00135a0a	チンピラＢ	小混混Ｂ	小混混Ｂ	
+PM4_10868	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	33	6	ROOM.G2/001377cf	司会者	主持人	主持人	
+PM4_10869	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/001379bc	観客１	觀衆１	观众１	
+PM4_10870	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00137a4a	観客２	觀衆２	观众２	
+PM4_10871	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00137ae2	観客３	觀衆３	观众３	
+PM4_10872	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00137e4c	うれしい	  真開心	  真开心	
+PM4_10873	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/00137e69	全然	完全	完全	
+PM4_10874	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00137e82	イザベルに見せたい	    想讓伊莎貝爾看	    想让伊莎贝尔看	
+PM4_10875	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	8	ROOM.G2/00138a1d	観客たち	  觀衆們	  观众们	
 PM4_10876	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	33	6	ROOM.G2/001394bf	魔族Ａ		魔族Ａ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10877	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	18	6	ROOM.G2/0013982d	魔族Ｂ		魔族Ｂ	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10878	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	6	ROOM.G2/0013fcfb	メイド	女僕		
-PM4_10879	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00145747	そうか。よかったな	原來如此。那太好了		
-PM4_10880	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0014576e	信じられん……	真難以置信……		
-PM4_10881	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00145791	うかれすぎんようにな	可別太得意		
-PM4_10882	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	16	4	ROOM.G2/0014639b	兵士	士兵		
+PM4_10878	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	6	ROOM.G2/0013fcfb	メイド	女僕	女仆	
+PM4_10879	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/00145747	そうか。よかったな	原來如此。那太好了	原来如此。那太好了	
+PM4_10880	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	14	ROOM.G2/0014576e	信じられん……	真難以置信……	真难以置信……	
+PM4_10881	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	20	ROOM.G2/00145791	うかれすぎんようにな	可別太得意	可别太得意	
+PM4_10882	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	16	4	ROOM.G2/0014639b	兵士	士兵	士兵	
 PM4_10883	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	15	6	ROOM.G2/0014662d	市民Ａ		市民Ａ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10884	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/001466ac	市民Ｃ		市民Ｃ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10885	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	24	4	ROOM.G2/001467fe	隊長		队长	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10886	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	42	8	ROOM.G2/0014d1bb	謎の女性	神秘女性		
-PM4_10887	选项人名UI(G2_op2)	已译(含CP932代换～)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0014f9dd	うなづく	    ～～		旧版因CP932缺字用～替代语气词，转简中建议润色还原
-PM4_10888	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0015355d	からかう	    調侃		
+PM4_10886	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	42	8	ROOM.G2/0014d1bb	謎の女性	神秘女性	神秘女性	
+PM4_10887	选项人名UI(G2_op2)	已译(含CP932代换～)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0014f9dd	うなづく	    ～～	    点头	旧版因CP932缺字用～替代语气词，转简中建议润色还原
+PM4_10888	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0015355d	からかう	    調侃	    调侃	
 PM4_10889	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/0015759d	店員		店员	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10890	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0015a6d1	町の人Ａ	鎮民Ａ		
-PM4_10891	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0015a7af	町の人Ｂ	鎮民Ｂ		
-PM4_10892	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	12	ROOM.G2/001639df	ウェイトレス	女服務生		
+PM4_10890	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0015a6d1	町の人Ａ	鎮民Ａ	镇民Ａ	
+PM4_10891	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/0015a7af	町の人Ｂ	鎮民Ｂ	镇民Ｂ	
+PM4_10892	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	12	ROOM.G2/001639df	ウェイトレス	女服務生	女服务生	
 PM4_10893	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	12	6	ROOM.G2/00163ac5	貴族Ａ		贵族Ａ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10894	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	15	6	ROOM.G2/00163c4b	貴族Ｂ		贵族Ｂ	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10895	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00163d60	貴族たち	貴族們		
-PM4_10896	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	4	ROOM.G2/00178389	ＯＫ	  好		
-PM4_10897	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/00179ff1	遊ぶ	  玩		
-PM4_10898	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0017a00a	遊ばない	    不玩		
-PM4_10899	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/00183c91	子供	孩子		
-PM4_10900	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	8	ROOM.G2/001843a2	子供たち	孩子們		
-PM4_10901	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001888c8	女の子の声	女孩的聲音		
-PM4_10902	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	12	ROOM.G2/00188cc2	強気な女の子	強悍的女孩		
-PM4_10903	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	8	ROOM.G2/0018d1a2	ノラネコ	怕生猫		
-PM4_10904	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	14	ROOM.G2/0019aea9	かわいい女の子	可愛的女孩		
-PM4_10905	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	120	4	ROOM.G2/001b1f4b	町人	鎮民		
-PM4_10906	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	451	6	ROOM.G2/001be4a4	カレン	凱倫		
-PM4_10907	选项人名UI(G2_op2)	已译(含CP932代换～)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/001c85de	いいよ	可以～		旧版因CP932缺字用～替代语气词，转简中建议润色还原
-PM4_10908	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/001c85f9	また今度にしよう	        下次再説		
-PM4_10909	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/001cb3ee	知りたい	  想知道		
-PM4_10910	选项人名UI(G2_op2)	已译(含CP932代换～)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/001cb40b	別にいい	  隨便～		旧版因CP932缺字用～替代语气词，转简中建议润色还原
-PM4_10911	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	6	ROOM.G2/001cf46c	ふたり	  兩人		
-PM4_10912	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/001d3eb0	ダメだ	  不行		
-PM4_10913	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/001d70cf	購入する	    購買		
-PM4_10914	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001d70ec	購入しない	    不購買		
+PM4_10895	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/00163d60	貴族たち	貴族們	贵族们	
+PM4_10896	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	4	ROOM.G2/00178389	ＯＫ	  好	  好	
+PM4_10897	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/00179ff1	遊ぶ	  玩	  玩	
+PM4_10898	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0017a00a	遊ばない	    不玩	    不玩	
+PM4_10899	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/00183c91	子供	孩子	孩子	
+PM4_10900	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	8	ROOM.G2/001843a2	子供たち	孩子們	孩子们	
+PM4_10901	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001888c8	女の子の声	女孩的聲音	女孩的声音	
+PM4_10902	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	12	ROOM.G2/00188cc2	強気な女の子	強悍的女孩	强悍的女孩	
+PM4_10903	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	12	8	ROOM.G2/0018d1a2	ノラネコ	怕生猫	怕生猫	
+PM4_10904	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	14	ROOM.G2/0019aea9	かわいい女の子	可愛的女孩	可爱的女孩	
+PM4_10905	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	120	4	ROOM.G2/001b1f4b	町人	鎮民	镇民	
+PM4_10906	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	451	6	ROOM.G2/001be4a4	カレン	凱倫	凯伦	
+PM4_10907	选项人名UI(G2_op2)	已译(含CP932代换～)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/001c85de	いいよ	可以～	可以呀	旧版因CP932缺字用～替代语气词，转简中建议润色还原
+PM4_10908	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	16	ROOM.G2/001c85f9	また今度にしよう	        下次再説	        下次再说	
+PM4_10909	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/001cb3ee	知りたい	  想知道	  想知道	
+PM4_10910	选项人名UI(G2_op2)	已译(含CP932代换～)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/001cb40b	別にいい	  隨便～	  随便吧	旧版因CP932缺字用～替代语气词，转简中建议润色还原
+PM4_10911	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	15	6	ROOM.G2/001cf46c	ふたり	  兩人	  两人	
+PM4_10912	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/001d3eb0	ダメだ	  不行	  不行	
+PM4_10913	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/001d70cf	購入する	    購買	    购买	
+PM4_10914	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001d70ec	購入しない	    不購買	    不购买	
 PM4_10915	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	9	4	ROOM.G2/001daf87	客Ａ		客Ａ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10916	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	9	4	ROOM.G2/001daff0	客Ｂ		客Ｂ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10917	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/001db06c	客Ｃ		客Ｃ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10918	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/001dc1ee	女性		女性	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10919	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	18	8	ROOM.G2/001e3897	赤い魔族	紅色魔族		
-PM4_10920	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	18	8	ROOM.G2/001e394e	緑の魔族	綠色魔族		
-PM4_10921	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/001e6bfa	あの人はいい人だと思う	      我覺得那人是好人		
-PM4_10922	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/001e6c25	あの人は悪い人かも	    也許那人是壞人		
-PM4_10923	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001e7e56	追いかける	    追上去		
-PM4_10924	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/001e7e75	帰る	回去		
-PM4_10925	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001e8bb9	参加しない	    不參加		
-PM4_10926	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	48	6	ROOM.G2/001ec844	ミーナ	米娜		
-PM4_10927	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	51	8	ROOM.G2/001eca73	ランジェ	蘭潔		
-PM4_10928	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	48	6	ROOM.G2/001eccb7	クレア	克蕾亞		
-PM4_10929	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	48	8	ROOM.G2/001ecf10	シェリナ	謝莉娜		
-PM4_10930	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	22	ROOM.G2/001f19d1	賞金%dＧを賜りました。	獲得獎金%dＧ。		占位符:%d
+PM4_10919	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	18	8	ROOM.G2/001e3897	赤い魔族	紅色魔族	红色魔族	
+PM4_10920	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	18	8	ROOM.G2/001e394e	緑の魔族	綠色魔族	绿色魔族	
+PM4_10921	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/001e6bfa	あの人はいい人だと思う	      我覺得那人是好人	      我觉得那人是好人	
+PM4_10922	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/001e6c25	あの人は悪い人かも	    也許那人是壞人	    也许那人是坏人	
+PM4_10923	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001e7e56	追いかける	    追上去	    追上去	
+PM4_10924	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/001e7e75	帰る	回去	回去	
+PM4_10925	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/001e8bb9	参加しない	    不參加	    不参加	
+PM4_10926	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	48	6	ROOM.G2/001ec844	ミーナ	米娜	米娜	
+PM4_10927	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	51	8	ROOM.G2/001eca73	ランジェ	蘭潔	兰洁	
+PM4_10928	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	48	6	ROOM.G2/001eccb7	クレア	克蕾亞	克蕾亚	
+PM4_10929	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	48	8	ROOM.G2/001ecf10	シェリナ	謝莉娜	谢莉娜	
+PM4_10930	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	22	ROOM.G2/001f19d1	賞金%dＧを賜りました。	獲得獎金%dＧ。	获得奖金%dＧ。	占位符:%d
 PM4_10931	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/001fff6b	攻撃		攻击	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10932	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/001fff8f	魔法		魔法	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10933	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	24	ROOM.G2/00200651	%dのダメージをあたえた！	造成%d點傷害！		占位符:%d
-PM4_10934	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/00200e3c	%dのダメージを受けた！	受到%d點傷害！		占位符:%d
+PM4_10933	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	24	ROOM.G2/00200651	%dのダメージをあたえた！	造成%d點傷害！	造成%d点伤害！	占位符:%d
+PM4_10934	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	22	ROOM.G2/00200e3c	%dのダメージを受けた！	受到%d點傷害！	受到%d点伤害！	占位符:%d
 PM4_10935	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00203a33	攻撃値：%d		攻击值：%d	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10936	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0020495b	パターン１	    模式１		
-PM4_10937	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0020497a	パターン２	    模式２		
-PM4_10938	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00204999	パターン３	    模式３		
-PM4_10939	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/002049b8	パターン４	    模式４		
-PM4_10940	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/002049d7	パターン５	    模式５		
-PM4_10941	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/002049f6	パターン６	    模式６		
-PM4_10942	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00204a15	パターン７	    模式７		
-PM4_10943	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00204a34	パターン８	    模式８		
-PM4_10944	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00218318	魔族たち	魔族們		
-PM4_10945	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/0021983a	娘の気持ちに応える	    回應女兒的心意		
-PM4_10946	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00219861	娘を説得する	    説服女兒		
-PM4_10947	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00219ccf	お父様	令尊		
+PM4_10936	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0020495b	パターン１	    模式１	    模式１	
+PM4_10937	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/0020497a	パターン２	    模式２	    模式２	
+PM4_10938	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00204999	パターン３	    模式３	    模式３	
+PM4_10939	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/002049b8	パターン４	    模式４	    模式４	
+PM4_10940	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/002049d7	パターン５	    模式５	    模式５	
+PM4_10941	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/002049f6	パターン６	    模式６	    模式６	
+PM4_10942	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00204a15	パターン７	    模式７	    模式７	
+PM4_10943	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00204a34	パターン８	    模式８	    模式８	
+PM4_10944	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00218318	魔族たち	魔族們	魔族们	
+PM4_10945	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/0021983a	娘の気持ちに応える	    回應女兒的心意	    回应女儿的心意	
+PM4_10946	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	12	ROOM.G2/00219861	娘を説得する	    説服女兒	    说服女儿	
+PM4_10947	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00219ccf	お父様	令尊	令尊	
 PM4_10948	选项人名UI(G2_op2)	空白(误删-必补)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00219cea	あなた		你	v119被删成纯空格，游戏内显示空框
-PM4_10949	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00219d05	ダーリン	親愛的		
-PM4_10950	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0021cfdf	参列客	出席者		
+PM4_10949	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00219d05	ダーリン	親愛的	亲爱的	
+PM4_10950	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/0021cfdf	参列客	出席者	出席者	
 PM4_10951	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	9	8	ROOM.G2/0021f9b8	宮廷人Ａ		宫廷人Ａ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10952	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	6	8	ROOM.G2/0021fa11	宮廷人Ｂ		宫廷人Ｂ	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10953	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00220d87	お客Ａ	客人Ａ		
-PM4_10954	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/00220ebc	お客Ｂ	客人Ｂ		
-PM4_10955	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00220f37	お客Ｃ	客人Ｃ		
+PM4_10953	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00220d87	お客Ａ	客人Ａ	客人Ａ	
+PM4_10954	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/00220ebc	お客Ｂ	客人Ｂ	客人Ｂ	
+PM4_10955	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/00220f37	お客Ｃ	客人Ｃ	客人Ｃ	
 PM4_10956	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	7	4	ROOM.G2/002215ec	女王		女王	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10957	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00222c1b	参列客男	男性來賓		
+PM4_10957	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00222c1b	参列客男	男性來賓	男性来宾	
 PM4_10958	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	6	2	ROOM.G2/002242e2	客		客	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10959	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	4	ROOM.G2/002266dc	使者		使者	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10960	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/00227056	商人１		商人１	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10961	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/00227585	商人２		商人２	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10962	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00228b67	メイドＡ	女僕Ａ		
-PM4_10963	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00228c57	メイドＢ	女僕Ｂ		
-PM4_10964	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00228d80	メイドＣ	女僕Ｃ		
-PM4_10965	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00228fb1	メイドたち	女僕們		
+PM4_10962	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00228b67	メイドＡ	女僕Ａ	女仆Ａ	
+PM4_10963	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00228c57	メイドＢ	女僕Ｂ	女仆Ｂ	
+PM4_10964	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00228d80	メイドＣ	女僕Ｃ	女仆Ｃ	
+PM4_10965	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	10	ROOM.G2/00228fb1	メイドたち	女僕們	女仆们	
 PM4_10966	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/002295f9	市民Ｂ		市民Ｂ	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10967	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/00229729	子供Ａ	孩子Ａ		
-PM4_10968	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/002297b1	子供Ｂ	孩子Ｂ		
-PM4_10969	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/0022bfaf	伝令	傳令		
-PM4_10970	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	93	8	ROOM.G2/0022fccd	イザベル	伊莎貝爾		
+PM4_10967	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/00229729	子供Ａ	孩子Ａ	孩子Ａ	
+PM4_10968	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/002297b1	子供Ｂ	孩子Ｂ	孩子Ｂ	
+PM4_10969	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	4	ROOM.G2/0022bfaf	伝令	傳令	传令	
+PM4_10970	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	93	8	ROOM.G2/0022fccd	イザベル	伊莎貝爾	伊莎贝尔	
 PM4_10971	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	9	6	ROOM.G2/00231eac	侍女Ａ		侍女Ａ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10972	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	6	6	ROOM.G2/00232754	侍女Ｂ		侍女Ｂ	原版为纯汉字/繁中沿用，转简中需核对简体化
 PM4_10973	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	3	6	ROOM.G2/002327fe	侍女Ｃ		侍女Ｃ	原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_10974	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00232938	侍女たち	侍女們		
-PM4_10975	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234a2e	サンプル	    範例		
-PM4_10976	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	4	4	DEVTEST.G2/00234a34	終了	結束		
-PM4_10977	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234a4b	００番台	００號台		
-PM4_10978	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234a4d	アルバム制覇	    制霸相簿		
-PM4_10979	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234a68	１０番台	１０號台		
-PM4_10980	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	16	DEVTEST.G2/00234a6e	ＳＰＲ命令（１）	ＳＰＲ指令（１）		
-PM4_10981	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234a85	２０番台	２０號台		
-PM4_10982	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234a93	ＳＰＲその２	  ＳＰＲ其２		
-PM4_10983	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234aa2	３０番台	３０號台		
-PM4_10984	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234ab4	ＳＰＲその３	  ＳＰＲ其３		
-PM4_10985	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	16	TEST.G2/00234abf	追加エンディング	        追加結局		
-PM4_10986	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	4	DEVTEST.G2/00234af0	音声	語音		
-PM4_10987	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234aff	お宝映像	寶藏影片		
-PM4_10988	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	8	DEVTEST.G2/00234b09	ムービー	    影片		
-PM4_10989	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234b1c	着せ替え地獄	    換裝地獄		
-PM4_10990	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	8	DEVTEST.G2/00234b26	バカンス	    假期		
-PM4_10991	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00234b3d	顔地獄	顏地獄		
-PM4_10992	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	8	DEVTEST.G2/00234b43	イベント	    事件		
-PM4_10993	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234b58	ほげほげ	    叫猫		
-PM4_10994	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	2	12	DEVTEST.G2/00234b60	エンディング	        結局		
-PM4_10995	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234b75	イベント地獄	    事件地獄		
-PM4_10996	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	6	DEVTEST.G2/00234b81	収穫祭	豐收祭		
-PM4_10997	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234b96	追加イベント	    追加事件		
-PM4_10998	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	14	TEST.G2/00234bb7	イベント確認用	    事件確認用		
-PM4_10999	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234c2e	オープニング	        開場		
-PM4_11000	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	16	TEST.G2/00234c34	魔界のプリンセス	        魔界公主		
-PM4_11001	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234c70	アドバタイズ	        廣告		
-PM4_11002	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234c72	魔界に帰る	    回魔界		
-PM4_11003	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00234c91	パパと	和父父		
-PM4_11004	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234cac	プリンセス	      公主		
-PM4_11005	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234ccb	キューブと	    和丘布		
-PM4_11006	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	16	TEST.G2/00234cea	ドラゴンユースと	        和龍騎士		
-PM4_11007	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234d6d	人間界の勇者	  人間界勇者		
-PM4_11008	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234d8e	暗黒街のボス	  黑暗街首領		
-PM4_11009	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	8	DEVTEST.G2/00234e20	ブレンド	    混合		
-PM4_11010	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00234ed2	夜の女	夜之女		
-PM4_11011	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00234f3a	詐欺師	詐騙師		
-PM4_11012	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234f55	王の側室	王的側室		
-PM4_11013	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234f72	富豪と結婚	和富豪結婚		
-PM4_11014	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234faa	メイド酒場	  女僕酒場		
-PM4_11015	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234fc9	シスター	    修女		
-PM4_11016	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/0023505d	芸術家	藝術家		
-PM4_11017	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00235078	普通の結婚	  普通結婚		
-PM4_11018	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00235097	フリーター	  無業遊民		
-PM4_11019	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/002350b6	将軍	將軍		
-PM4_11020	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/002350cf	オーク嫁	嫁給奧克		
-PM4_11021	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	14	TEST.G2/0023514a	真人間界の勇者	真正人間界勇者		
-PM4_11022	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/0023523d	人間の勝利	  人類勝利		
-PM4_11023	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/0023525c	魔族の勝利	  魔族勝利		
-PM4_11024	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/0023527b	魔族と共存	與魔族共存		
-PM4_11025	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/0023529a	魔族消える	  魔族消失		
-PM4_11026	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/002352b9	第二次大戦	第二次大戰		
-PM4_11027	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/002352d8	一家団欒	闔家歡聚		
-PM4_11028	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	2	4	DEVTEST.G2/002354cc	再生	播放		
-PM4_11029	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/002359a3	ドレス①	  洋裝①		
-PM4_11030	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/002359c0	ドレス②	  洋裝②		
-PM4_11031	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00235a58	ちび	  迷		
-PM4_11032	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00235a96	ロー	  低		
-PM4_11033	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00235ad4	ハイ	  高		
+PM4_10974	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	8	ROOM.G2/00232938	侍女たち	侍女們	侍女们	
+PM4_10975	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234a2e	サンプル	    範例	    范例	
+PM4_10976	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	4	4	DEVTEST.G2/00234a34	終了	結束	结束	
+PM4_10977	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234a4b	００番台	００號台	００号台	
+PM4_10978	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234a4d	アルバム制覇	    制霸相簿	    制霸相簿	
+PM4_10979	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234a68	１０番台	１０號台	１０号台	
+PM4_10980	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	16	DEVTEST.G2/00234a6e	ＳＰＲ命令（１）	ＳＰＲ指令（１）	ＳＰＲ指令（１）	
+PM4_10981	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234a85	２０番台	２０號台	２０号台	
+PM4_10982	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234a93	ＳＰＲその２	  ＳＰＲ其２	  ＳＰＲ其２	
+PM4_10983	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234aa2	３０番台	３０號台	３０号台	
+PM4_10984	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234ab4	ＳＰＲその３	  ＳＰＲ其３	  ＳＰＲ其３	
+PM4_10985	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	16	TEST.G2/00234abf	追加エンディング	        追加結局	        追加结局	
+PM4_10986	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	4	DEVTEST.G2/00234af0	音声	語音	语音	
+PM4_10987	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234aff	お宝映像	寶藏影片	宝藏影片	
+PM4_10988	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	8	DEVTEST.G2/00234b09	ムービー	    影片	    影片	
+PM4_10989	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234b1c	着せ替え地獄	    換裝地獄	    换装地狱	
+PM4_10990	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	8	DEVTEST.G2/00234b26	バカンス	    假期	    假期	
+PM4_10991	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00234b3d	顔地獄	顏地獄	颜地狱	
+PM4_10992	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	8	DEVTEST.G2/00234b43	イベント	    事件	    事件	
+PM4_10993	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234b58	ほげほげ	    叫猫	    叫猫	
+PM4_10994	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	2	12	DEVTEST.G2/00234b60	エンディング	        結局	        结局	
+PM4_10995	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234b75	イベント地獄	    事件地獄	    事件地狱	
+PM4_10996	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	6	DEVTEST.G2/00234b81	収穫祭	豐收祭	丰收祭	
+PM4_10997	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234b96	追加イベント	    追加事件	    追加事件	
+PM4_10998	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	14	TEST.G2/00234bb7	イベント確認用	    事件確認用	    事件确认用	
+PM4_10999	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234c2e	オープニング	        開場	        开场	
+PM4_11000	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	16	TEST.G2/00234c34	魔界のプリンセス	        魔界公主	        魔界公主	
+PM4_11001	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	12	DEVTEST.G2/00234c70	アドバタイズ	        廣告	        广告	
+PM4_11002	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234c72	魔界に帰る	    回魔界	    回魔界	
+PM4_11003	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00234c91	パパと	和父父	和爸爸	
+PM4_11004	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234cac	プリンセス	      公主	      公主	
+PM4_11005	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234ccb	キューブと	    和丘布	    和丘布	
+PM4_11006	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	16	TEST.G2/00234cea	ドラゴンユースと	        和龍騎士	        和龙骑士	
+PM4_11007	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234d6d	人間界の勇者	  人間界勇者	  人间界勇者	
+PM4_11008	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00234d8e	暗黒街のボス	  黑暗街首領	  黑暗街首领	
+PM4_11009	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	1	8	DEVTEST.G2/00234e20	ブレンド	    混合	    混合	
+PM4_11010	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00234ed2	夜の女	夜之女	夜之女	
+PM4_11011	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00234f3a	詐欺師	詐騙師	诈骗师	
+PM4_11012	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234f55	王の側室	王的側室	王的侧室	
+PM4_11013	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234f72	富豪と結婚	和富豪結婚	和富豪结婚	
+PM4_11014	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00234faa	メイド酒場	  女僕酒場	  女仆酒场	
+PM4_11015	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00234fc9	シスター	    修女	    修女	
+PM4_11016	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/0023505d	芸術家	藝術家	艺术家	
+PM4_11017	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00235078	普通の結婚	  普通結婚	  普通结婚	
+PM4_11018	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00235097	フリーター	  無業遊民	  无业游民	
+PM4_11019	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/002350b6	将軍	將軍	将军	
+PM4_11020	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/002350cf	オーク嫁	嫁給奧克	嫁给奥克	
+PM4_11021	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	14	TEST.G2/0023514a	真人間界の勇者	真正人間界勇者	真正人间界勇者	
+PM4_11022	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/0023523d	人間の勝利	  人類勝利	  人类胜利	
+PM4_11023	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/0023525c	魔族の勝利	  魔族勝利	  魔族胜利	
+PM4_11024	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/0023527b	魔族と共存	與魔族共存	与魔族共存	
+PM4_11025	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/0023529a	魔族消える	  魔族消失	  魔族消失	
+PM4_11026	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/002352b9	第二次大戦	第二次大戰	第二次大战	
+PM4_11027	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/002352d8	一家団欒	闔家歡聚	阖家欢聚	
+PM4_11028	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	2	4	DEVTEST.G2/002354cc	再生	播放	播放	
+PM4_11029	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/002359a3	ドレス①	  洋裝①	  洋装①	
+PM4_11030	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/002359c0	ドレス②	  洋裝②	  洋装②	
+PM4_11031	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00235a58	ちび	  迷	  迷	
+PM4_11032	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00235a96	ロー	  低	  低	
+PM4_11033	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00235ad4	ハイ	  高	  高	
 PM4_11034	选项人名UI(G2_op2)	未改(日文汉字-简中需转)	DEVTEST.G2|ROOM.G2|TEST.G2	6	12	ROOM.G2/00235c85	成功率：%d％		成功率：%d％	占位符:%d; 原版为纯汉字/繁中沿用，转简中需核对简体化
-PM4_11035	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00235c85	シルク	  絲綢		
-PM4_11036	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00235cc5	豪華な	  華麗		
-PM4_11037	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00235d85	メイド服	  女僕服		
-PM4_11038	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00235e3e	ワンピース	    連衣裙		
-PM4_11039	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00235e82	レザー	  皮革		
-PM4_11040	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00235f02	ノースリーブ	        無袖		
-PM4_11041	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00235f48	ウェディング	        婚紗		
-PM4_11042	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00235fd2	寝巻き	  睡衣		
-PM4_11043	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/0023609e	竜のレオター	    龍的項鏈		
-PM4_11044	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00236199	喜び	喜悅		
-PM4_11045	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/002361d7	怒り	憤怒		
-PM4_11046	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00236215	悲しみ	  悲傷		
-PM4_11047	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00236255	驚き	驚訝		
-PM4_11048	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00236293	疑い	疑惑		
-PM4_11049	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/002362d1	照れ	羞澀		
-PM4_11050	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/0023630f	困る	為難		
-PM4_11051	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/0023638b	すねる	鬧脾氣		
-PM4_11052	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/002363cb	不調	不滿		
-PM4_11053	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	2	TEST.G2/002364d1	娘	女		
-PM4_11054	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/002364e8	その他	  其他		
-PM4_11055	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	2	6	DEVTEST.G2/0023677d	もどる	  返回		
-PM4_11056	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	28	ROOM.G2/0023970f	着々と成果が上がっています。	成果正逐歩提升。		
-PM4_11057	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	32	ROOM.G2/00239740	授業に身が入らなかったようです。	看來上課不太專心。		
-PM4_11058	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	18	ROOM.G2/00239775	サボっています……	上課渾水摸魚……		
-PM4_11059	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	18	ROOM.G2/0023979c	今日は日曜日です。	今天是星期日。		
-PM4_11060	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/002397c3	お金が足りません。	錢不足。		
-PM4_11061	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	24	ROOM.G2/002397f6	上手く教えられたようだ。	看來教得還不錯。		
-PM4_11062	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	28	ROOM.G2/00239823	今日は何か失敗したようだ……	今天好像有點失敗……		
-PM4_11063	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	30	ROOM.G2/002398ae	今日はちゃんと仕事をこなした。	今天有好好工作。		
-PM4_11064	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/00234a07	テスト用スクリプト			仅DEVTEST/TEST测试脚本
-PM4_11065	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	6	TEST.G2/00234ae4	後日談			
-PM4_11066	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	30	DEVTEST.G2/00234d9d	基本的なスプライトのテスト㌍㍍			仅DEVTEST/TEST测试脚本
-PM4_11067	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	10	TEST.G2/00234dc8	王宮魔術師			
-PM4_11068	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	6	TEST.G2/00234de7	魔道士			
-PM4_11069	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	8	TEST.G2/00234e36	伯爵夫人			
-PM4_11070	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	12	TEST.G2/00234e53	下級貴族婦人			
-PM4_11071	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	6	TEST.G2/00234f06	司法官			
-PM4_11072	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/00234f21	官僚			
-PM4_11073	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/00234f91	歌姫			
-PM4_11074	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/00235153	アニメーション指定			仅DEVTEST/TEST测试脚本
-PM4_11075	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/0023517a	アニメーション０番			仅DEVTEST/TEST测试脚本
-PM4_11076	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/002351cf	アニメーション１番			仅DEVTEST/TEST测试脚本
-PM4_11077	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/00235224	アニメーション２番			仅DEVTEST/TEST测试脚本
-PM4_11078	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	2	6	DEVTEST.G2/00235279	クリア			仅DEVTEST/TEST测试脚本
-PM4_11079	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	20	DEVTEST.G2/002352c3	移動とズームのテスト			仅DEVTEST/TEST测试脚本
-PM4_11080	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	16	DEVTEST.G2/00235330	（０，０）へ移動			仅DEVTEST/TEST测试脚本
-PM4_11081	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	14	DEVTEST.G2/00235384	元の位置へ移動			仅DEVTEST/TEST测试脚本
-PM4_11082	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	10	TEST.G2/002353a9	中背景を白			仅DEVTEST/TEST测试脚本
-PM4_11083	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	4	DEVTEST.G2/002353d6	縮小			
-PM4_11084	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	10	TEST.G2/00235400	中背景を黒			仅DEVTEST/TEST测试脚本
-PM4_11085	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	4	DEVTEST.G2/00235428	拡大			
-PM4_11086	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	12	TEST.G2/00235457	場所名を消す			仅DEVTEST/TEST测试脚本
-PM4_11087	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	18	TEST.G2/00235492	イベントＣＧを出す			仅DEVTEST/TEST测试脚本
-PM4_11088	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	4	DEVTEST.G2/002354f0	停止			
-PM4_11089	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	18	TEST.G2/002354f0	イベントＣＧを黒に			仅DEVTEST/TEST测试脚本
-PM4_11090	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	18	TEST.G2/00235552	イベントＣＧを白に			仅DEVTEST/TEST测试脚本
-PM4_11091	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	22	TEST.G2/002355b4	別のイベントＣＧを出す			仅DEVTEST/TEST测试脚本
-PM4_11092	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	10	TEST.G2/00235616	右から登場			仅DEVTEST/TEST测试脚本
-PM4_11093	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	10	TEST.G2/002356a5	左から登場			仅DEVTEST/TEST测试脚本
-PM4_11094	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	6	TEST.G2/00235720	白に！			仅DEVTEST/TEST测试脚本
-PM4_11095	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	6	TEST.G2/00235776	もどす			仅DEVTEST/TEST测试脚本
-PM4_11096	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	6	TEST.G2/002357ab	黒に！			仅DEVTEST/TEST测试脚本
-PM4_11097	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	8	TEST.G2/00235801	おしまい			仅DEVTEST/TEST测试脚本
-PM4_11098	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/0023598a	世代			
-PM4_11099	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/002359dd	表情			
-PM4_11100	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	10	DEVTEST.G2/00235a3d	音声番号：			
-PM4_11101	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	6	TEST.G2/00235d45	魔術師			
-PM4_11102	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	10	TEST.G2/00235f8e	不良化時服			
-PM4_11103	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/0023615b	普通			
-PM4_11104	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/0023634d	緊張			
-PM4_11105	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	2	DEVTEST.G2/00236986	春			
-PM4_11106	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	2	DEVTEST.G2/0023699d	夏			
-PM4_11107	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	2	DEVTEST.G2/002369b4	秋			
-PM4_11108	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	2	DEVTEST.G2/002369cb	冬			
-PM4_11109	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	42	EBOOT/0x100F10	メモリースティック㏍をチェックしています。	正在檢査Memory Stick……		
-PM4_11110	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	51	EBOOT/0x100F3C	メモリースティック㏍の不要なデータを削除\nしますか？	是否清除Memory Stick内的\n不要資料？		
-PM4_11111	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	74	EBOOT/0x100F70	メモリースティック㏍が\nフォーマットされていません。\nフォーマットしますか？	Memory Stick尚未\n完成格式化。\n是否執行格式化？		
-PM4_11112	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	94	EBOOT/0x100FBC	フォーマットしています。\nメモリースティック㏍を抜いたり、\n本体の電源を切ったりしないで下さい。	正在格式化。\n請勿拔出Memory Stick，\n或關閉主機電源。		
-PM4_11113	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	51	EBOOT/0x10101C	フォーマットに失敗しました。\nセーブを中止しますか？	格式化失敗了。\n是否中止保存？		
-PM4_11114	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	134	EBOOT/0x101050	メモリースティック㏍が見つかりません。\nこのゲームのデータをセーブするには\n416KB以上の空き容量が必要です。\nこのままゲームを続けますか？	找不到Memory Stick。\n保存本遊戲資料需要\n416KB以上可用空間。\n是否繼續遊戲？		
-PM4_11115	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	140	EBOOT/0x1010D8	メモリースティック㏍の空き容量が足りません。\nこのゲームのデータをセーブするには\n416KB以上の空き容量が必要です。\nこのままゲームを続けますか？	Memory Stick可用空間不足。\n保存本遊戲資料需要\n416KB以上可用空間。\n是否繼續遊戲？		
-PM4_11116	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	96	EBOOT/0x101168	メモリースティック㏍のセーブデータが\n破損している可能性があります。\nこのままゲームを続けますか？	Memory Stick的保存資料\n可能已經破損。\n是否繼續遊戲？		
-PM4_11117	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	57	EBOOT/0x1011CC	セーブデータが破損しています\nこのままゲームを続けますか？	保存資料已經破損\n是否繼續遊戲？		
-PM4_11118	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	90	EBOOT/0x101208	メモリースティック㏍のセーブデータが\n破損している可能性があります。\nロードを中止しますか？	Memory Stick的保存資料\n可能已經破損。\n是否中止讀取？		
-PM4_11119	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	30	EBOOT/0x101264	セーブデータをロードしますか？	是否讀取保存資料？		
-PM4_11120	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x101284	ロードしています。\nメモリースティック㏍を抜いたり、\n本体の電源を切ったりしないで下さい。	正在讀取。\n請勿拔出Memory Stick，\n或關閉主機電源。		
-PM4_11121	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x1012E0	メモリースティック㏍のセーブデータが\n破損している可能性があります。\nセーブを続けますか？	Memory Stick的保存資料\n可能已經破損。\n是否繼續保存？		
-PM4_11122	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	134	EBOOT/0x10133C	メモリースティック㏍の空き容量が足りません。\nこのゲームのデータをセーブするには\n416KB以上の空き容量が必要です。\nセーブを中止しますか？	Memory Stick可用空間不足。\n保存本遊戲資料需要\n416KB以上可用空間。\n是否中止保存？		
-PM4_11123	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	16	EBOOT/0x1013C4	セーブしますか？	是否保存？		
-PM4_11124	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	30	EBOOT/0x1013D8	セーブデータを上書きしますか？	是否覆蓋保存資料？		
-PM4_11125	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x1013F8	セーブしています。\nメモリースティック㏍を抜いたり、\n本体の電源を切ったりしないで下さい。	正在保存。\n請勿拔出Memory Stick，\n或關閉主機電源。		
-PM4_11126	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	45	EBOOT/0x101454	セーブに失敗しました。\nセーブを中止しますか？	保存失敗了。\n是否中止保存？		
-PM4_11127	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	61	EBOOT/0x101484	メモリースティック㏍が見つかりません。\nセーブを中止しますか？	找不到Memory Stick。\n是否中止保存？		
-PM4_11128	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	61	EBOOT/0x1014C4	メモリースティック㏍が見つかりません。\nロードを中止しますか？	找不到Memory Stick。\n是否中止讀取？		
-PM4_11129	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	78	EBOOT/0x101504	メモリースティック㏍にセーブデータが\n存在していません。\nロードを中止しますか？	Memory Stick内沒有\n保存資料。\n是否中止讀取？		
-PM4_11130	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	39	EBOOT/0x101554	システムデータのセーブを\n中止しますか？	系統資料的保存\n是否中止？		
-PM4_11131	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	78	EBOOT/0x10157C	セーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	保存失敗了。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11132	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	94	EBOOT/0x1015CC	メモリースティック㏍が見つかりません。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	找不到Memory Stick。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11133	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	167	EBOOT/0x10162C	メモリースティック㏍の空き容量が足りません。\nこのゲームのデータをセーブするには\n416KB以上の空き容量が必要です。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	Memory Stick可用空間不足。\n保存本遊戲資料需要\n416KB以上可用空間。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11134	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	84	EBOOT/0x1016D4	フォーマットに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	格式化失敗了。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11135	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	76	EBOOT/0x10172C	メモリースティック㏍が、\nフォーマットされていません。\nロードを中止しますか？	Memory Stick尚未\n執行格式化。\n是否中止讀取？		
-PM4_11136	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	80	EBOOT/0x10177C	システムデータをセーブしないと\nアルバムデータ等が反映されません。\n宜しいですか？	若不保存系統資料，\n相簿等資料將無法更新。\n是否確定？		
-PM4_11137	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	105	EBOOT/0x1017D0	メモリースティック㏍のセーブデータが\n破損している可能性があります。\n破損データを破棄して\nセーブしますか？	Memory Stick的保存資料\n可能已經破損。\n是否放棄破損資料，\n重新保存？		
-PM4_11138	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x10183C	メモリースティック㏍が抜かれました。\nロードに失敗しました。\nこのままゲームを続けますか？	Memory Stick已被拔出。\n讀取失敗了。\n是否繼續遊戲？		
-PM4_11139	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	115	EBOOT/0x101898	スリープモードに移行してから復帰したため\n処理が中断されました。\nロードに失敗しました。\nこのままゲームを続けますか？	進入睡眠模式後恢復，\n處理被中斷了。\n讀取失敗了。\n是否繼續遊戲？		
-PM4_11140	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	115	EBOOT/0x10190C	メモリースティック㏍が抜かれました。\nセーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	Memory Stick已被拔出。\n保存失敗了。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11141	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	142	EBOOT/0x101980	スリープモードに移行してから復帰したため\n処理が中断されました。\nセーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	進入睡眠模式後恢復，\n處理被中斷了。\n保存失敗了。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11142	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	82	EBOOT/0x101A10	メモリースティック㏍が抜かれました。\nセーブに失敗しました。\nセーブを中止しますか？	Memory Stick已被拔出。\n保存失敗了。\n是否中止保存？		
-PM4_11143	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	109	EBOOT/0x101A64	スリープモードに移行してから復帰したため\n処理が中断されました。\nセーブに失敗しました。\nセーブを中止しますか？	進入睡眠模式後恢復，\n處理被中斷了。\n保存失敗了。\n是否中止保存？		
-PM4_11144	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	82	EBOOT/0x101AD4	メモリースティック㏍が抜かれました。\nロードに失敗しました。\nロードを中止しますか？	Memory Stick已被拔出。\n讀取失敗了。\n是否中止讀取？		
-PM4_11145	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	109	EBOOT/0x101B28	スリープモードに移行してから復帰したため\n処理が中断されました。\nロードに失敗しました。\nロードを中止しますか？	進入睡眠模式後恢復，\n處理被中斷了。\n讀取失敗了。\n是否中止讀取？		
-PM4_11146	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	121	EBOOT/0x101B98	メモリースティック㏍がロックされています。\nセーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	Memory Stick被鎖定中。\n保存失敗了。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11147	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x101C14	メモリースティック㏍がロックされています。\nセーブに失敗しました。\nセーブを中止しますか？	Memory Stick被鎖定中。\n保存失敗了。\n是否中止保存？		
-PM4_11148	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	65	EBOOT/0x101C70	メモリースティック㏍が抜かれました。\nこのままゲームを続けますか？	Memory Stick已被拔出。\n是否繼續遊戲？		
-PM4_11149	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	92	EBOOT/0x101CB4	スリープモードに移行してから復帰したため\n処理が中断されました。\nこのままゲームを続けますか？	進入睡眠模式後恢復，\n處理被中斷了。\n是否繼續遊戲？		
-PM4_11150	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	92	EBOOT/0x101D14	メモリースティック㏍が抜かれました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	Memory Stick已被拔出。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11151	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	119	EBOOT/0x101D74	スリープモードに移行してから復帰したため\n処理が中断されました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	進入睡眠模式後恢復，\n處理被中斷了。\n是否中止系統資料保存，\n返回標題畫面？		
-PM4_11152	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	59	EBOOT/0x101DEC	メモリースティック㏍が抜かれました。\nセーブを中止しますか？	Memory Stick已被拔出。\n是否中止保存？		
-PM4_11153	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	86	EBOOT/0x101E28	スリープモードに移行してから復帰したため\n処理が中断されました。\nセーブを中止しますか？	進入睡眠模式後恢復，\n處理被中斷了。\n是否中止保存？		
-PM4_11154	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	59	EBOOT/0x101E80	メモリースティック㏍が抜かれました。\nロードを中止しますか？	Memory Stick已被拔出。\n是否中止讀取？		
-PM4_11155	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	86	EBOOT/0x101EBC	スリープモードに移行してから復帰したため\n処理が中断されました。\nロードを中止しますか？	進入睡眠模式後恢復，\n處理被中斷了。\n是否中止讀取？		
-PM4_11156	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	50	EBOOT/0x1037A0	"#filegoto で指定された""%s""を開くことができません。"	無法讀取 #filegoto 指定的「%s」。		占位符:%s
-PM4_11157	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	50	EBOOT/0x1037D4	"#filecall で指定された""%s""を開くことができません。"	無法讀取 #filecall 指定的「%s」。		占位符:%s
-PM4_11158	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	51	EBOOT/0x103808	"#spr.image で指定された""%s""を開くことができません。"	無法讀取 #spr.image 指定的「%s」。		占位符:%s
-PM4_11159	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	55	EBOOT/0x10383C	"#menu.icon.def で指定された""%s""を開くことができません。"	無法讀取 #menu.icon.def 指定的「%s」。		占位符:%s
-PM4_11160	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	40	EBOOT/0x103874	"画像ファイル""%s""の指定に誤りがあります。"	圖像「%s」的指定有誤。		占位符:%s
-PM4_11161	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	52	EBOOT/0x1038A0	"#menu.image で指定された""%s""を開くことができません。"	無法讀取 #menu.image 指定的「%s」。		占位符:%s
-PM4_11162	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	40	EBOOT/0x1038D8	"画像ファイル""%s""を開くことができません。"	無法讀取圖像「%s」。		占位符:%s
-PM4_11163	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	49	EBOOT/0x103904	"#se.play で指定された""%s""を開くことができません。"	無法讀取 #se.play 指定的「%s」。		占位符:%s
-PM4_11164	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	47	EBOOT/0x103938	"#voice で指定された""%s""を開くことができません。"	無法讀取 #voice 指定的「%s」。		占位符:%s
-PM4_11165	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	50	EBOOT/0x103968	"#bgm.play で指定された""%s""を開くことができません。"	無法讀取 #bgm.play 指定的「%s」。		占位符:%s
-PM4_11166	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	52	EBOOT/0x10399C	"#media.play で指定された""%s""を開くことができません。"	無法讀取 #media.play 指定的「%s」。		占位符:%s
-PM4_11167	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	51	EBOOT/0x1039D4	"#act.voice で指定された""%s""を開くことができません。"	無法讀取 #act.voice 指定的「%s」。		占位符:%s
-PM4_11168	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	47	EBOOT/0x103A08	"#sgoto で指定された""%s""を開くことができません。"	無法讀取 #sgoto 指定的「%s」。		占位符:%s
-PM4_11169	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	47	EBOOT/0x103A38	"#scall で指定された""%s""を開くことができません。"	無法讀取 #scall 指定的「%s」。		占位符:%s
+PM4_11035	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00235c85	シルク	  絲綢	  丝绸	
+PM4_11036	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00235cc5	豪華な	  華麗	  华丽	
+PM4_11037	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	8	TEST.G2/00235d85	メイド服	  女僕服	  女仆服	
+PM4_11038	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	10	TEST.G2/00235e3e	ワンピース	    連衣裙	    连衣裙	
+PM4_11039	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00235e82	レザー	  皮革	  皮革	
+PM4_11040	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00235f02	ノースリーブ	        無袖	        无袖	
+PM4_11041	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/00235f48	ウェディング	        婚紗	        婚纱	
+PM4_11042	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00235fd2	寝巻き	  睡衣	  睡衣	
+PM4_11043	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	12	TEST.G2/0023609e	竜のレオター	    龍的項鏈	    龙紧身衣	
+PM4_11044	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00236199	喜び	喜悅	喜悦	
+PM4_11045	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/002361d7	怒り	憤怒	愤怒	
+PM4_11046	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/00236215	悲しみ	  悲傷	  悲伤	
+PM4_11047	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00236255	驚き	驚訝	惊讶	
+PM4_11048	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/00236293	疑い	疑惑	疑惑	
+PM4_11049	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/002362d1	照れ	羞澀	羞涩	
+PM4_11050	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/0023630f	困る	為難	为难	
+PM4_11051	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/0023638b	すねる	鬧脾氣	闹脾气	
+PM4_11052	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	4	TEST.G2/002363cb	不調	不滿	不满	
+PM4_11053	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	2	TEST.G2/002364d1	娘	女	女	
+PM4_11054	选项人名UI(G2_op2)	已译(繁中)	TEST.G2	1	6	TEST.G2/002364e8	その他	  其他	  其他	
+PM4_11055	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2	2	6	DEVTEST.G2/0023677d	もどる	  返回	  返回	
+PM4_11056	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	28	ROOM.G2/0023970f	着々と成果が上がっています。	成果正逐歩提升。	成果正逐步提升。	
+PM4_11057	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	32	ROOM.G2/00239740	授業に身が入らなかったようです。	看來上課不太專心。	看来上课不太专心。	
+PM4_11058	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	18	ROOM.G2/00239775	サボっています……	上課渾水摸魚……	上课浑水摸鱼……	
+PM4_11059	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	9	18	ROOM.G2/0023979c	今日は日曜日です。	今天是星期日。	今天是星期日。	
+PM4_11060	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	18	ROOM.G2/002397c3	お金が足りません。	錢不足。	钱不足。	
+PM4_11061	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	24	ROOM.G2/002397f6	上手く教えられたようだ。	看來教得還不錯。	看来教得还不错。	
+PM4_11062	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	6	28	ROOM.G2/00239823	今日は何か失敗したようだ……	今天好像有點失敗……	今天好像有点失败……	
+PM4_11063	选项人名UI(G2_op2)	已译(繁中)	DEVTEST.G2|ROOM.G2|TEST.G2	3	30	ROOM.G2/002398ae	今日はちゃんと仕事をこなした。	今天有好好工作。	今天有好好工作。	
+PM4_11064	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/00234a07	テスト用スクリプト		测试用脚本	仅DEVTEST/TEST测试脚本
+PM4_11065	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	6	TEST.G2/00234ae4	後日談		后日谈	
+PM4_11066	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	30	DEVTEST.G2/00234d9d	基本的なスプライトのテスト㌍㍍		基本精灵图测试㌍㍍	仅DEVTEST/TEST测试脚本
+PM4_11067	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	10	TEST.G2/00234dc8	王宮魔術師		王宫魔术师	
+PM4_11068	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	6	TEST.G2/00234de7	魔道士		魔道士	
+PM4_11069	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	8	TEST.G2/00234e36	伯爵夫人		伯爵夫人	
+PM4_11070	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	12	TEST.G2/00234e53	下級貴族婦人		下级贵族夫人	
+PM4_11071	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	6	TEST.G2/00234f06	司法官		司法官	
+PM4_11072	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/00234f21	官僚		官僚	
+PM4_11073	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/00234f91	歌姫		歌姬	
+PM4_11074	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/00235153	アニメーション指定		指定动画	仅DEVTEST/TEST测试脚本
+PM4_11075	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/0023517a	アニメーション０番		动画０号	仅DEVTEST/TEST测试脚本
+PM4_11076	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/002351cf	アニメーション１番		动画１号	仅DEVTEST/TEST测试脚本
+PM4_11077	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	18	DEVTEST.G2/00235224	アニメーション２番		动画２号	仅DEVTEST/TEST测试脚本
+PM4_11078	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	2	6	DEVTEST.G2/00235279	クリア		清除	仅DEVTEST/TEST测试脚本
+PM4_11079	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	20	DEVTEST.G2/002352c3	移動とズームのテスト		移动与缩放测试	仅DEVTEST/TEST测试脚本
+PM4_11080	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	16	DEVTEST.G2/00235330	（０，０）へ移動		移动至（０，０）	仅DEVTEST/TEST测试脚本
+PM4_11081	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	DEVTEST.G2	1	14	DEVTEST.G2/00235384	元の位置へ移動		移动至原位	仅DEVTEST/TEST测试脚本
+PM4_11082	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	10	TEST.G2/002353a9	中背景を白		中背景变白	仅DEVTEST/TEST测试脚本
+PM4_11083	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	4	DEVTEST.G2/002353d6	縮小		缩小	
+PM4_11084	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	10	TEST.G2/00235400	中背景を黒		中背景变黑	仅DEVTEST/TEST测试脚本
+PM4_11085	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	4	DEVTEST.G2/00235428	拡大		放大	
+PM4_11086	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	12	TEST.G2/00235457	場所名を消す		消除地点名	仅DEVTEST/TEST测试脚本
+PM4_11087	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	18	TEST.G2/00235492	イベントＣＧを出す		显示事件ＣＧ	仅DEVTEST/TEST测试脚本
+PM4_11088	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	4	DEVTEST.G2/002354f0	停止		停止	
+PM4_11089	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	18	TEST.G2/002354f0	イベントＣＧを黒に		事件ＣＧ变黑	仅DEVTEST/TEST测试脚本
+PM4_11090	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	18	TEST.G2/00235552	イベントＣＧを白に		事件ＣＧ变白	仅DEVTEST/TEST测试脚本
+PM4_11091	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	22	TEST.G2/002355b4	別のイベントＣＧを出す		显示其他事件ＣＧ	仅DEVTEST/TEST测试脚本
+PM4_11092	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	10	TEST.G2/00235616	右から登場		从右侧登场	仅DEVTEST/TEST测试脚本
+PM4_11093	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	10	TEST.G2/002356a5	左から登場		从左侧登场	仅DEVTEST/TEST测试脚本
+PM4_11094	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	6	TEST.G2/00235720	白に！		变白！	仅DEVTEST/TEST测试脚本
+PM4_11095	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	6	TEST.G2/00235776	もどす		还原	仅DEVTEST/TEST测试脚本
+PM4_11096	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	6	TEST.G2/002357ab	黒に！		变黑！	仅DEVTEST/TEST测试脚本
+PM4_11097	开发调试(DEVTEST_TEST_可选)	未译(调试-可选)	TEST.G2	1	8	TEST.G2/00235801	おしまい		结束	仅DEVTEST/TEST测试脚本
+PM4_11098	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/0023598a	世代		世代	
+PM4_11099	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/002359dd	表情		表情	
+PM4_11100	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	10	DEVTEST.G2/00235a3d	音声番号：		语音编号：	
+PM4_11101	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	6	TEST.G2/00235d45	魔術師		魔术师	
+PM4_11102	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	10	TEST.G2/00235f8e	不良化時服		不良化服装	
+PM4_11103	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/0023615b	普通		普通	
+PM4_11104	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	TEST.G2	1	4	TEST.G2/0023634d	緊張		紧张	
+PM4_11105	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	2	DEVTEST.G2/00236986	春		春	
+PM4_11106	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	2	DEVTEST.G2/0023699d	夏		夏	
+PM4_11107	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	2	DEVTEST.G2/002369b4	秋		秋	
+PM4_11108	开发调试(DEVTEST_TEST_可选)	未改(调试汉字-可选)	DEVTEST.G2	1	2	DEVTEST.G2/002369cb	冬		冬	
+PM4_11109	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	42	EBOOT/0x100F10	メモリースティック㏍をチェックしています。	正在檢査Memory Stick……	正在检查Memory Stick……	
+PM4_11110	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	51	EBOOT/0x100F3C	メモリースティック㏍の不要なデータを削除\nしますか？	是否清除Memory Stick内的\n不要資料？	是否清除Memory Stick内的\n多余数据？	
+PM4_11111	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	74	EBOOT/0x100F70	メモリースティック㏍が\nフォーマットされていません。\nフォーマットしますか？	Memory Stick尚未\n完成格式化。\n是否執行格式化？	Memory Stick尚未\n完成格式化。\n是否执行格式化？	
+PM4_11112	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	94	EBOOT/0x100FBC	フォーマットしています。\nメモリースティック㏍を抜いたり、\n本体の電源を切ったりしないで下さい。	正在格式化。\n請勿拔出Memory Stick，\n或關閉主機電源。	正在格式化。\n请勿拔出Memory Stick，\n或关闭主机电源。	
+PM4_11113	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	51	EBOOT/0x10101C	フォーマットに失敗しました。\nセーブを中止しますか？	格式化失敗了。\n是否中止保存？	格式化失败了。\n是否中止保存？	
+PM4_11114	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	134	EBOOT/0x101050	メモリースティック㏍が見つかりません。\nこのゲームのデータをセーブするには\n416KB以上の空き容量が必要です。\nこのままゲームを続けますか？	找不到Memory Stick。\n保存本遊戲資料需要\n416KB以上可用空間。\n是否繼續遊戲？	找不到Memory Stick。\n保存本游戏数据需要\n416KB以上可用空间。\n是否继续游戏？	
+PM4_11115	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	140	EBOOT/0x1010D8	メモリースティック㏍の空き容量が足りません。\nこのゲームのデータをセーブするには\n416KB以上の空き容量が必要です。\nこのままゲームを続けますか？	Memory Stick可用空間不足。\n保存本遊戲資料需要\n416KB以上可用空間。\n是否繼續遊戲？	Memory Stick可用空间不足。\n保存本游戏数据需要\n416KB以上可用空间。\n是否继续游戏？	
+PM4_11116	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	96	EBOOT/0x101168	メモリースティック㏍のセーブデータが\n破損している可能性があります。\nこのままゲームを続けますか？	Memory Stick的保存資料\n可能已經破損。\n是否繼續遊戲？	Memory Stick的保存数据\n可能已经损坏。\n是否继续游戏？	
+PM4_11117	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	57	EBOOT/0x1011CC	セーブデータが破損しています\nこのままゲームを続けますか？	保存資料已經破損\n是否繼續遊戲？	保存数据已经损坏\n是否继续游戏？	
+PM4_11118	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	90	EBOOT/0x101208	メモリースティック㏍のセーブデータが\n破損している可能性があります。\nロードを中止しますか？	Memory Stick的保存資料\n可能已經破損。\n是否中止讀取？	Memory Stick的保存数据\n可能已经损坏。\n是否中止读取？	
+PM4_11119	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	30	EBOOT/0x101264	セーブデータをロードしますか？	是否讀取保存資料？	是否读取保存数据？	
+PM4_11120	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x101284	ロードしています。\nメモリースティック㏍を抜いたり、\n本体の電源を切ったりしないで下さい。	正在讀取。\n請勿拔出Memory Stick，\n或關閉主機電源。	正在读取。\n请勿拔出Memory Stick，\n或关闭主机电源。	
+PM4_11121	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x1012E0	メモリースティック㏍のセーブデータが\n破損している可能性があります。\nセーブを続けますか？	Memory Stick的保存資料\n可能已經破損。\n是否繼續保存？	Memory Stick的保存数据\n可能已经损坏。\n是否继续保存？	
+PM4_11122	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	134	EBOOT/0x10133C	メモリースティック㏍の空き容量が足りません。\nこのゲームのデータをセーブするには\n416KB以上の空き容量が必要です。\nセーブを中止しますか？	Memory Stick可用空間不足。\n保存本遊戲資料需要\n416KB以上可用空間。\n是否中止保存？	Memory Stick可用空间不足。\n保存本游戏数据需要\n416KB以上可用空间。\n是否中止保存？	
+PM4_11123	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	16	EBOOT/0x1013C4	セーブしますか？	是否保存？	是否保存？	
+PM4_11124	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	30	EBOOT/0x1013D8	セーブデータを上書きしますか？	是否覆蓋保存資料？	是否覆盖保存数据？	
+PM4_11125	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x1013F8	セーブしています。\nメモリースティック㏍を抜いたり、\n本体の電源を切ったりしないで下さい。	正在保存。\n請勿拔出Memory Stick，\n或關閉主機電源。	正在保存。\n请勿拔出Memory Stick，\n或关闭主机电源。	
+PM4_11126	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	45	EBOOT/0x101454	セーブに失敗しました。\nセーブを中止しますか？	保存失敗了。\n是否中止保存？	保存失败了。\n是否中止保存？	
+PM4_11127	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	61	EBOOT/0x101484	メモリースティック㏍が見つかりません。\nセーブを中止しますか？	找不到Memory Stick。\n是否中止保存？	找不到Memory Stick。\n是否中止保存？	
+PM4_11128	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	61	EBOOT/0x1014C4	メモリースティック㏍が見つかりません。\nロードを中止しますか？	找不到Memory Stick。\n是否中止讀取？	找不到Memory Stick。\n是否中止读取？	
+PM4_11129	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	78	EBOOT/0x101504	メモリースティック㏍にセーブデータが\n存在していません。\nロードを中止しますか？	Memory Stick内沒有\n保存資料。\n是否中止讀取？	Memory Stick内没有\n保存数据。\n是否中止读取？	
+PM4_11130	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	39	EBOOT/0x101554	システムデータのセーブを\n中止しますか？	系統資料的保存\n是否中止？	是否中止\n系统数据的保存？	
+PM4_11131	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	78	EBOOT/0x10157C	セーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	保存失敗了。\n是否中止系統資料保存，\n返回標題畫面？	保存失败了。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11132	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	94	EBOOT/0x1015CC	メモリースティック㏍が見つかりません。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	找不到Memory Stick。\n是否中止系統資料保存，\n返回標題畫面？	找不到Memory Stick。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11133	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	167	EBOOT/0x10162C	メモリースティック㏍の空き容量が足りません。\nこのゲームのデータをセーブするには\n416KB以上の空き容量が必要です。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	Memory Stick可用空間不足。\n保存本遊戲資料需要\n416KB以上可用空間。\n是否中止系統資料保存，\n返回標題畫面？	Memory Stick可用空间不足。\n保存本游戏数据需要\n416KB以上可用空间。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11134	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	84	EBOOT/0x1016D4	フォーマットに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	格式化失敗了。\n是否中止系統資料保存，\n返回標題畫面？	格式化失败了。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11135	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	76	EBOOT/0x10172C	メモリースティック㏍が、\nフォーマットされていません。\nロードを中止しますか？	Memory Stick尚未\n執行格式化。\n是否中止讀取？	Memory Stick尚未\n执行格式化。\n是否中止读取？	
+PM4_11136	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	80	EBOOT/0x10177C	システムデータをセーブしないと\nアルバムデータ等が反映されません。\n宜しいですか？	若不保存系統資料，\n相簿等資料將無法更新。\n是否確定？	若不保存系统数据，\n相簿等数据将无法更新。\n是否确定？	
+PM4_11137	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	105	EBOOT/0x1017D0	メモリースティック㏍のセーブデータが\n破損している可能性があります。\n破損データを破棄して\nセーブしますか？	Memory Stick的保存資料\n可能已經破損。\n是否放棄破損資料，\n重新保存？	Memory Stick的保存数据\n可能已经损坏。\n是否放弃损坏数据，\n重新保存？	
+PM4_11138	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x10183C	メモリースティック㏍が抜かれました。\nロードに失敗しました。\nこのままゲームを続けますか？	Memory Stick已被拔出。\n讀取失敗了。\n是否繼續遊戲？	Memory Stick已被拔出。\n读取失败了。\n是否继续游戏？	
+PM4_11139	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	115	EBOOT/0x101898	スリープモードに移行してから復帰したため\n処理が中断されました。\nロードに失敗しました。\nこのままゲームを続けますか？	進入睡眠模式後恢復，\n處理被中斷了。\n讀取失敗了。\n是否繼續遊戲？	进入睡眠模式后恢复，\n处理被中断了。\n读取失败了。\n是否继续游戏？	
+PM4_11140	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	115	EBOOT/0x10190C	メモリースティック㏍が抜かれました。\nセーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	Memory Stick已被拔出。\n保存失敗了。\n是否中止系統資料保存，\n返回標題畫面？	Memory Stick已被拔出。\n保存失败了。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11141	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	142	EBOOT/0x101980	スリープモードに移行してから復帰したため\n処理が中断されました。\nセーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	進入睡眠模式後恢復，\n處理被中斷了。\n保存失敗了。\n是否中止系統資料保存，\n返回標題畫面？	进入睡眠模式后恢复，\n处理被中断了。\n保存失败了。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11142	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	82	EBOOT/0x101A10	メモリースティック㏍が抜かれました。\nセーブに失敗しました。\nセーブを中止しますか？	Memory Stick已被拔出。\n保存失敗了。\n是否中止保存？	Memory Stick已被拔出。\n保存失败了。\n是否中止保存？	
+PM4_11143	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	109	EBOOT/0x101A64	スリープモードに移行してから復帰したため\n処理が中断されました。\nセーブに失敗しました。\nセーブを中止しますか？	進入睡眠模式後恢復，\n處理被中斷了。\n保存失敗了。\n是否中止保存？	进入睡眠模式后恢复，\n处理被中断了。\n保存失败了。\n是否中止保存？	
+PM4_11144	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	82	EBOOT/0x101AD4	メモリースティック㏍が抜かれました。\nロードに失敗しました。\nロードを中止しますか？	Memory Stick已被拔出。\n讀取失敗了。\n是否中止讀取？	Memory Stick已被拔出。\n读取失败了。\n是否中止读取？	
+PM4_11145	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	109	EBOOT/0x101B28	スリープモードに移行してから復帰したため\n処理が中断されました。\nロードに失敗しました。\nロードを中止しますか？	進入睡眠模式後恢復，\n處理被中斷了。\n讀取失敗了。\n是否中止讀取？	进入睡眠模式后恢复，\n处理被中断了。\n读取失败了。\n是否中止读取？	
+PM4_11146	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	121	EBOOT/0x101B98	メモリースティック㏍がロックされています。\nセーブに失敗しました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	Memory Stick被鎖定中。\n保存失敗了。\n是否中止系統資料保存，\n返回標題畫面？	Memory Stick已被锁定。\n保存失败了。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11147	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	88	EBOOT/0x101C14	メモリースティック㏍がロックされています。\nセーブに失敗しました。\nセーブを中止しますか？	Memory Stick被鎖定中。\n保存失敗了。\n是否中止保存？	Memory Stick已被锁定。\n保存失败了。\n是否中止保存？	
+PM4_11148	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	65	EBOOT/0x101C70	メモリースティック㏍が抜かれました。\nこのままゲームを続けますか？	Memory Stick已被拔出。\n是否繼續遊戲？	Memory Stick已被拔出。\n是否继续游戏？	
+PM4_11149	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	92	EBOOT/0x101CB4	スリープモードに移行してから復帰したため\n処理が中断されました。\nこのままゲームを続けますか？	進入睡眠模式後恢復，\n處理被中斷了。\n是否繼續遊戲？	进入睡眠模式后恢复，\n处理被中断了。\n是否继续游戏？	
+PM4_11150	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	92	EBOOT/0x101D14	メモリースティック㏍が抜かれました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	Memory Stick已被拔出。\n是否中止系統資料保存，\n返回標題畫面？	Memory Stick已被拔出。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11151	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	119	EBOOT/0x101D74	スリープモードに移行してから復帰したため\n処理が中断されました。\nシステムデータのセーブを中止して\nタイトルへ戻りますか？	進入睡眠模式後恢復，\n處理被中斷了。\n是否中止系統資料保存，\n返回標題畫面？	进入睡眠模式后恢复，\n处理被中断了。\n是否中止系统数据保存，\n返回标题画面？	
+PM4_11152	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	59	EBOOT/0x101DEC	メモリースティック㏍が抜かれました。\nセーブを中止しますか？	Memory Stick已被拔出。\n是否中止保存？	Memory Stick已被拔出。\n是否中止保存？	
+PM4_11153	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	86	EBOOT/0x101E28	スリープモードに移行してから復帰したため\n処理が中断されました。\nセーブを中止しますか？	進入睡眠模式後恢復，\n處理被中斷了。\n是否中止保存？	进入睡眠模式后恢复，\n处理被中断了。\n是否中止保存？	
+PM4_11154	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	59	EBOOT/0x101E80	メモリースティック㏍が抜かれました。\nロードを中止しますか？	Memory Stick已被拔出。\n是否中止讀取？	Memory Stick已被拔出。\n是否中止读取？	
+PM4_11155	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	86	EBOOT/0x101EBC	スリープモードに移行してから復帰したため\n処理が中断されました。\nロードを中止しますか？	進入睡眠模式後恢復，\n處理被中斷了。\n是否中止讀取？	进入睡眠模式后恢复，\n处理被中断了。\n是否中止读取？	
+PM4_11156	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	50	EBOOT/0x1037A0	"#filegoto で指定された""%s""を開くことができません。"	無法讀取 #filegoto 指定的「%s」。	无法读取文件跳转指定的「%s」。	占位符:%s
+PM4_11157	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	50	EBOOT/0x1037D4	"#filecall で指定された""%s""を開くことができません。"	無法讀取 #filecall 指定的「%s」。	无法读取文件调用指定的「%s」。	占位符:%s
+PM4_11158	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	51	EBOOT/0x103808	"#spr.image で指定された""%s""を開くことができません。"	無法讀取 #spr.image 指定的「%s」。	无法读取精灵图像指定的「%s」。	占位符:%s
+PM4_11159	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	55	EBOOT/0x10383C	"#menu.icon.def で指定された""%s""を開くことができません。"	無法讀取 #menu.icon.def 指定的「%s」。	无法读取菜单图标定义指定的「%s」。	占位符:%s
+PM4_11160	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	40	EBOOT/0x103874	"画像ファイル""%s""の指定に誤りがあります。"	圖像「%s」的指定有誤。	图像「%s」的指定有误。	占位符:%s
+PM4_11161	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	52	EBOOT/0x1038A0	"#menu.image で指定された""%s""を開くことができません。"	無法讀取 #menu.image 指定的「%s」。	无法读取菜单图像指定的「%s」。	占位符:%s
+PM4_11162	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	40	EBOOT/0x1038D8	"画像ファイル""%s""を開くことができません。"	無法讀取圖像「%s」。	无法读取图像「%s」。	占位符:%s
+PM4_11163	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	49	EBOOT/0x103904	"#se.play で指定された""%s""を開くことができません。"	無法讀取 #se.play 指定的「%s」。	无法读取音效播放指定的「%s」。	占位符:%s
+PM4_11164	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	47	EBOOT/0x103938	"#voice で指定された""%s""を開くことができません。"	無法讀取 #voice 指定的「%s」。	无法读取语音指定的「%s」。	占位符:%s
+PM4_11165	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	50	EBOOT/0x103968	"#bgm.play で指定された""%s""を開くことができません。"	無法讀取 #bgm.play 指定的「%s」。	无法读取背景音乐指定的「%s」。	占位符:%s
+PM4_11166	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	52	EBOOT/0x10399C	"#media.play で指定された""%s""を開くことができません。"	無法讀取 #media.play 指定的「%s」。	无法读取媒体播放指定的「%s」。	占位符:%s
+PM4_11167	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	51	EBOOT/0x1039D4	"#act.voice で指定された""%s""を開くことができません。"	無法讀取 #act.voice 指定的「%s」。	无法读取动作语音指定的「%s」。	占位符:%s
+PM4_11168	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	47	EBOOT/0x103A08	"#sgoto で指定された""%s""を開くことができません。"	無法讀取 #sgoto 指定的「%s」。	无法读取脚本跳转指定的「%s」。	占位符:%s
+PM4_11169	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	47	EBOOT/0x103A38	"#scall で指定された""%s""を開くことができません。"	無法讀取 #scall 指定的「%s」。	无法读取脚本调用指定的「%s」。	占位符:%s
 PM4_11170	系统弹窗(EBOOT)	未译(日文-必补)	EBOOT.BIN	1	12	EBOOT/0x105E4C	セーブデータ		存档数据	PSP存档界面副标题未翻
-PM4_11171	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	30	EBOOT/0x105E80	プリンセスメーカー4 ポータブル	美少女夢工廠4 攜帶版		
-PM4_11172	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	68	EBOOT/0x105EB0	このデータは、「プリンセスメーカー4 ポータブル」のセーブデータです。	此資料為《美少女夢工廠4 攜帶版》的保存資料。		
-PM4_11173	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	6	EBOOT/0x1040A8	サイズ			
-PM4_11174	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	18	EBOOT/0x1040BC	スクリプト実行位置			
-PM4_11175	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	20	EBOOT/0x1040D0	位置確認データサイズ			
-PM4_11176	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	14	EBOOT/0x1040E8	位置確認データ			
-PM4_11177	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	18	EBOOT/0x1040F8	最後の既読ポイント			
-PM4_11178	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x10410C	スレッド番号			
-PM4_11179	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x10411C	スレッド種別			
-PM4_11180	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	20	EBOOT/0x10412C	停止中, スレッド終了			
-PM4_11181	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	24	EBOOT/0x104144	コマンド開始スタック位置			
-PM4_11182	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x1041B0	管理キー終端			
-PM4_11183	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x1041C0	スクリプト数			
-PM4_11184	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	8	EBOOT/0x1041D0	キー番号			
-PM4_11185	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	10	EBOOT/0x1041DC	アクセス数			
-PM4_11186	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x1041E8	スクリプト名			
-PM4_11187	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	14	EBOOT/0x1041F8	スクリプト有無			
-PM4_11188	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	8	EBOOT/0x104208	管理キー			
-PM4_11189	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	8	EBOOT/0x104398	値タイプ			
-PM4_11190	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	8	EBOOT/0x1043A4	値エリア			
+PM4_11171	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	30	EBOOT/0x105E80	プリンセスメーカー4 ポータブル	美少女夢工廠4 攜帶版	美少女梦工厂4 携带版	
+PM4_11172	系统弹窗(EBOOT)	已译(繁中)	EBOOT.BIN	1	68	EBOOT/0x105EB0	このデータは、「プリンセスメーカー4 ポータブル」のセーブデータです。	此資料為《美少女夢工廠4 攜帶版》的保存資料。	此数据为《美少女梦工厂4 携带版》的保存数据。	
+PM4_11173	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	6	EBOOT/0x1040A8	サイズ		大小	
+PM4_11174	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	18	EBOOT/0x1040BC	スクリプト実行位置		脚本执行位置	
+PM4_11175	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	20	EBOOT/0x1040D0	位置確認データサイズ		位置确认数据大小	
+PM4_11176	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	14	EBOOT/0x1040E8	位置確認データ		位置确认数据	
+PM4_11177	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	18	EBOOT/0x1040F8	最後の既読ポイント		最后的已读点	
+PM4_11178	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x10410C	スレッド番号		线程编号	
+PM4_11179	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x10411C	スレッド種別		线程类型	
+PM4_11180	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	20	EBOOT/0x10412C	停止中, スレッド終了		停止中, 线程结束	
+PM4_11181	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	24	EBOOT/0x104144	コマンド開始スタック位置		指令开始栈位置	
+PM4_11182	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x1041B0	管理キー終端		管理键终端	
+PM4_11183	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x1041C0	スクリプト数		脚本数	
+PM4_11184	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	8	EBOOT/0x1041D0	キー番号		键编号	
+PM4_11185	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	10	EBOOT/0x1041DC	アクセス数		访问数	
+PM4_11186	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	12	EBOOT/0x1041E8	スクリプト名		脚本名	
+PM4_11187	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	14	EBOOT/0x1041F8	スクリプト有無		脚本有无	
+PM4_11188	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	8	EBOOT/0x104208	管理キー		管理键	
+PM4_11189	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	8	EBOOT/0x104398	値タイプ		值类型	
+PM4_11190	调试屏(EBOOT_可选)	未译(调试-可选)	EBOOT.BIN	1	8	EBOOT/0x1043A4	値エリア		值区域	
