@@ -1,0 +1,33 @@
+== PM4 v119 corpus input sanity (baseline, 2026-12-09) ==
+unique entries: 11190
+physical slots: 47789
+min(slot length) == min_byte_budget for every entry: True
+G2 slots: cp932 byte count of current target == slot length: True
+EBOOT slots: cp932 byte count of JP source == slot length (capacity): True
+current TC entries over byte budget: 0
+entries with '～': 5175 | affected slots: 16232
+placeholder tokens in dedup sources: {'%d': 36, '%2d': 2, '%s': 14}
+line-break count diff (TC-JP) for translated entries: {-3: 1, -2: 6, -1: 215, 0: 10554, 1: 212, 2: 25, 3: 8, 4: 8, 5: 1, 7: 1, 8: 2, 9: 1, 10: 1, 11: 1}
+JP shinjitai residue (pruned heuristic table): distinct 51 occurrences 2556
+  top: {'説': 1126, '為': 656, '師': 213, '並': 50, '聞': 43, '歩': 42, '毎': 38, '論': 36, '練': 33, '鎮': 31, '飯': 28, '撃': 25, '優': 25, '値': 21, '復': 19, '滅': 16, '預': 15, '響': 14, '訪': 13, '躍': 10}
+
+TC name-variant counts in zh_current_tc:
+  丘布: 96
+  莉潔: 9
+  莉澤: 100
+  克莉絲蒂娜: 11
+  瑪莉: 133
+  瓦羅亞: 91
+  凱倫: 69
+  夏爾: 54
+  克蕾斯: 14
+  泰瑞莎: 2
+  特蕾莎: 13
+  凱特西: 8
+  猫妖精: 11
+  海斯: 1
+  巾特莉西亞: 1
+  西拉克: 1
+  雷隆: 8
+
+special symbol occurrences in zh_current_tc: {'…': 9808, '♪': 115, '㍍': 70, '・': 30, '─': 8, 'ー': 9, '㌍': 284, '―': 180, '△': 6, '☆': 2, '①': 1, '②': 1}

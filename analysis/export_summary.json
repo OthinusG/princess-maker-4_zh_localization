@@ -1,0 +1,29 @@
+{
+  "total_unique_entries": 11190,
+  "total_physical_occurrences": 47789,
+  "by_scope": {
+    "正文剧情(G2_op1)": 10484,
+    "选项人名UI(G2_op2)": 579,
+    "开发调试(DEVTEST_TEST_可选)": 45,
+    "系统弹窗(EBOOT)": 64,
+    "调试屏(EBOOT_可选)": 18
+  },
+  "by_status": {
+    "已译(繁中)": 6233,
+    "已译(含CP932代换～)": 4785,
+    "异常(3行变4行)": 8,
+    "未改(日文汉字-简中需转)": 82,
+    "未译(日文-必补)": 5,
+    "空白(误删-必补)": 5,
+    "异常(夹英文-必修)": 9,
+    "未译(调试-可选)": 41,
+    "未改(调试汉字-可选)": 22
+  },
+  "anomalies_and_missing_unique_count": 172,
+  "outputs": {
+    "dedup_csv": "E:\\Gemini\\pm4-font-fix\\export_jp_zh\\PM4_全量中日对照_去重工作表.csv",
+    "dedup_tsv": "E:\\Gemini\\pm4-font-fix\\export_jp_zh\\PM4_全量中日对照_去重工作表.tsv",
+    "missing_and_anomalies_csv": "E:\\Gemini\\pm4-font-fix\\export_jp_zh\\PM4_需补译与异常文本清单.csv",
+    "full_records_jsonl": "E:\\Gemini\\pm4-font-fix\\export_jp_zh\\PM4_全量中日对照_全记录映射.jsonl"
+  }
+}

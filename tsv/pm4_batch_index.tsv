@@ -1,0 +1,36 @@
+batch_id	phase	scope	id_start	id_end	id_count	slots	tilde_entries	placeholder_entries	min_budget	mean_budget	note
+T01	P1-pilot	mixed	PM4_01746	PM4_11170	109	999	8	13	2	22.3	scattered ids; explicit list tsv/t01_mustfix_ids.txt; excluded from M/U/E batches
+M01	P2-main	正文剧情(G2_op1)	PM4_00001	PM4_00350	350	1056	147	0	8	57.4	ROOM.G2 offset order; T01 ids excluded
+M02	P2-main	正文剧情(G2_op1)	PM4_00351	PM4_00700	350	1311	140	0	4	42.4	ROOM.G2 offset order; T01 ids excluded
+M03	P2-main	正文剧情(G2_op1)	PM4_00701	PM4_01050	350	1131	163	0	6	48.6	ROOM.G2 offset order; T01 ids excluded
+M04	P2-main	正文剧情(G2_op1)	PM4_01051	PM4_01400	350	1107	191	0	8	47.0	ROOM.G2 offset order; T01 ids excluded
+M05	P2-main	正文剧情(G2_op1)	PM4_01401	PM4_01751	350	1137	160	0	4	53.9	ROOM.G2 offset order; T01 ids excluded
+M06	P2-main	正文剧情(G2_op1)	PM4_01752	PM4_02101	350	1185	176	0	8	56.0	ROOM.G2 offset order; T01 ids excluded
+M07	P2-main	正文剧情(G2_op1)	PM4_02102	PM4_02451	350	1119	192	0	8	64.0	ROOM.G2 offset order; T01 ids excluded
+M08	P2-main	正文剧情(G2_op1)	PM4_02452	PM4_02801	350	1083	204	0	6	63.5	ROOM.G2 offset order; T01 ids excluded
+M09	P2-main	正文剧情(G2_op1)	PM4_02802	PM4_03151	350	1050	257	0	10	64.2	ROOM.G2 offset order; T01 ids excluded
+M10	P2-main	正文剧情(G2_op1)	PM4_03152	PM4_03501	350	1071	179	0	10	61.3	ROOM.G2 offset order; T01 ids excluded
+M11	P2-main	正文剧情(G2_op1)	PM4_03502	PM4_03851	350	1071	186	0	6	55.6	ROOM.G2 offset order; T01 ids excluded
+M12	P2-main	正文剧情(G2_op1)	PM4_03852	PM4_04202	350	1071	159	0	5	47.2	ROOM.G2 offset order; T01 ids excluded
+M13	P2-main	正文剧情(G2_op1)	PM4_04203	PM4_04554	350	1068	170	0	6	55.8	ROOM.G2 offset order; T01 ids excluded
+M14	P2-main	正文剧情(G2_op1)	PM4_04555	PM4_04904	350	1086	140	0	4	55.7	ROOM.G2 offset order; T01 ids excluded
+M15	P2-main	正文剧情(G2_op1)	PM4_04905	PM4_05255	350	1122	202	0	6	44.4	ROOM.G2 offset order; T01 ids excluded
+M16	P2-main	正文剧情(G2_op1)	PM4_05256	PM4_05606	350	1152	186	0	4	41.6	ROOM.G2 offset order; T01 ids excluded
+M17	P2-main	正文剧情(G2_op1)	PM4_05607	PM4_05957	350	1158	201	0	6	41.5	ROOM.G2 offset order; T01 ids excluded
+M18	P2-main	正文剧情(G2_op1)	PM4_05958	PM4_06308	350	1101	160	0	4	38.6	ROOM.G2 offset order; T01 ids excluded
+M19	P2-main	正文剧情(G2_op1)	PM4_06309	PM4_06658	350	1110	189	0	4	44.0	ROOM.G2 offset order; T01 ids excluded
+M20	P2-main	正文剧情(G2_op1)	PM4_06659	PM4_07008	350	1077	182	0	4	37.7	ROOM.G2 offset order; T01 ids excluded
+M21	P2-main	正文剧情(G2_op1)	PM4_07009	PM4_07358	350	1050	225	0	6	38.9	ROOM.G2 offset order; T01 ids excluded
+M22	P2-main	正文剧情(G2_op1)	PM4_07359	PM4_07710	350	1107	179	0	4	41.7	ROOM.G2 offset order; T01 ids excluded
+M23	P2-main	正文剧情(G2_op1)	PM4_07711	PM4_08062	350	1080	205	0	6	42.8	ROOM.G2 offset order; T01 ids excluded
+M24	P2-main	正文剧情(G2_op1)	PM4_08063	PM4_08420	350	1083	182	0	4	38.7	ROOM.G2 offset order; T01 ids excluded
+M25	P2-main	正文剧情(G2_op1)	PM4_08421	PM4_08772	350	1077	175	0	4	35.4	ROOM.G2 offset order; T01 ids excluded
+M26	P2-main	正文剧情(G2_op1)	PM4_08773	PM4_09123	350	1134	173	0	8	43.0	ROOM.G2 offset order; T01 ids excluded
+M27	P2-main	正文剧情(G2_op1)	PM4_09124	PM4_09475	350	1341	141	0	2	46.9	ROOM.G2 offset order; T01 ids excluded
+M28	P2-main	正文剧情(G2_op1)	PM4_09476	PM4_09827	350	1056	134	0	4	48.4	ROOM.G2 offset order; T01 ids excluded
+M29	P2-main	正文剧情(G2_op1)	PM4_09828	PM4_10182	350	1059	85	0	6	50.1	ROOM.G2 offset order; T01 ids excluded
+M30	P2-main	正文剧情(G2_op1)	PM4_10183	PM4_10484	301	924	81	0	4	52.7	ROOM.G2 offset order; T01 ids excluded
+U01	P3-ui	选项人名UI(G2_op2)	PM4_10485	PM4_10777	252	8530	0	18	4	10.2	tight budgets 2-32B; T01 ids excluded
+U02	P3-ui	选项人名UI(G2_op2)	PM4_10778	PM4_11063	252	4956	3	3	2	10.0	tight budgets 2-32B; T01 ids excluded
+E01	P3-ui	系统弹窗(EBOOT)	PM4_11109	PM4_11172	63	63	0	14	16	75.5	EBOOT strings; T01 id excluded
+D01	P4-optional	debug	PM4_11064	PM4_11190	63	64	0	0	2	10.9	two ranges 11064-11108 & 11173-11190; debug-only; deferred
